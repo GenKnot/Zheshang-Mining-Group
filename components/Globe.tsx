@@ -5,7 +5,7 @@ import { useMemo, useRef } from 'react';
 import * as THREE from 'three';
 import type { Lang } from '../lib/content';
 import { coverage } from '../lib/coverage';
-import { projects, projLang } from '../lib/site';
+import { featured, projects, projLang } from '../lib/site';
 import { view } from '../lib/store';
 import { webglAvailable } from '../lib/webgl';
 
@@ -149,10 +149,11 @@ function Scene({ labels, still }: { labels: React.RefObject<HTMLDivElement | nul
     return line;
   }, []);
 
-  // 从两处办公室到各项目所在地的弧线：就近的那一处出发，越远拱得越高
+  // 从两处办公室到项目所在地的弧线：就近的那一处出发，越远拱得越高。
+  // 项目多了之后只给有现场照片的项目画弧线和文字，其余只留一个小标记，免得满屏都是线
   const routes = useMemo(
     () =>
-      projects.map((p) => {
+      featured.map((p) => {
         const b = toVec(p.coord[0], p.coord[1]).normalize();
         const from = PLACES.map((o) => toVec(o.lat, o.lon).normalize()).sort((x, y) => x.angleTo(b) - y.angleTo(b))[0];
         const ang = Math.max(0.02, from.angleTo(b));
@@ -235,7 +236,7 @@ function Scene({ labels, still }: { labels: React.RefObject<HTMLDivElement | nul
       };
       PLACES.forEach((pl, i) => place(i, pl.lat, pl.lon, true));
       // 离办公室很近的项目（广西紧挨着香港）：标签改放到标记下方，免得和办公室的标签叠在一起
-      projects.forEach((p, i) =>
+      featured.forEach((p, i) =>
         place(
           PLACES.length + i,
           p.coord[0],
@@ -306,7 +307,7 @@ export default function Globe({ lang }: { lang: Lang }) {
             <span>{p.coord}</span>
           </div>
         ))}
-        {projects.map((p) => (
+        {featured.map((p) => (
           <div key={p.slug} className="pl">
             <b>{p.t[projLang(lang)].country}</b>
             <span>{coverage[lang].site}</span>

@@ -3,7 +3,7 @@
 import Link from 'next/link';
 import { useEffect, useRef, useState } from 'react';
 import type { Lang } from '../lib/content';
-import { summit } from '../lib/site';
+import { extraLang, news, summit } from '../lib/site';
 import { view } from '../lib/store';
 import Label from './Label';
 import PageHero from './PageHero';
@@ -12,6 +12,7 @@ const pad = (n: number) => String(n).padStart(2, '0');
 
 export default function SummitView({ lang }: { lang: Lang }) {
   const s = summit[lang];
+  const nw = news(lang);
   const ref = useRef<HTMLElement>(null);
   const [active, setActive] = useState(0);
   const [prog, setProg] = useState(0);
@@ -98,6 +99,53 @@ export default function SummitView({ lang }: { lang: Lang }) {
                 </li>
               ))}
             </ul>
+          </article>
+        ))}
+      </section>
+
+      {/* 活动动态：公司参加过的行业会议 */}
+      <section className="pd-block" lang={extraLang(lang) === lang ? undefined : 'en'}>
+        <div data-reveal>
+          <Label>{nw.label}</Label>
+        </div>
+        {nw.items.map((it) => (
+          <article className="newsitem" key={it.title} data-reveal>
+            <header className="news-head">
+              <small>
+                ■ {it.date} · {it.place}
+              </small>
+              <h2>{it.title}</h2>
+              <p className="news-lead">{it.lead}</p>
+            </header>
+            <figure className="news-cover">
+              <img src={it.cover} alt={it.title} />
+            </figure>
+            <dl className="news-facts">
+              {it.facts.map((f) => (
+                <div key={f.k}>
+                  <dt>{f.k}</dt>
+                  <dd>{f.v}</dd>
+                </div>
+              ))}
+            </dl>
+            <div className="news-body">
+              {it.blocks.map((bl) => (
+                <section key={bl.h}>
+                  <h3>{bl.h}</h3>
+                  {bl.p.map((x) => (
+                    <p key={x}>{x}</p>
+                  ))}
+                </section>
+              ))}
+            </div>
+            <div className="news-gallery">
+              {it.photos.map((ph) => (
+                <figure key={ph.src}>
+                  <img src={ph.src} alt={ph.cap} loading="lazy" />
+                  <figcaption>{ph.cap}</figcaption>
+                </figure>
+              ))}
+            </div>
           </article>
         ))}
       </section>

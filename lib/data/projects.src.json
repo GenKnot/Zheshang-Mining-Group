@@ -4,6 +4,10 @@
       "zh-cn": "南美",
       "en": "South America"
     },
+    "north-america": {
+      "zh-cn": "北美",
+      "en": "North America"
+    },
     "africa": {
       "zh-cn": "非洲",
       "en": "Africa"
@@ -12,13 +16,25 @@
       "zh-cn": "中亚",
       "en": "Central Asia"
     },
+    "mongolia": {
+      "zh-cn": "蒙古",
+      "en": "Mongolia"
+    },
     "south-asia": {
       "zh-cn": "南亚",
       "en": "South Asia"
     },
+    "southeast-asia": {
+      "zh-cn": "东南亚",
+      "en": "Southeast Asia"
+    },
     "china": {
       "zh-cn": "中国",
       "en": "China"
+    },
+    "oceania": {
+      "zh-cn": "大洋洲",
+      "en": "Oceania"
     }
   },
   "projects": [
@@ -219,6 +235,746 @@
           ]
         }
       }
+    },
+    {
+      "slug": "peru-copper-gold",
+      "region": "south-america",
+      "symbols": [
+        "Cu",
+        "Au"
+      ],
+      "images": 1,
+      "brief": true,
+      "coord": [
+        -14.5,
+        -72.5
+      ],
+      "t": {
+        "zh-cn": {
+          "name": "秘鲁南部铜金矿项目",
+          "country": "秘鲁",
+          "mineral": "铜、金，伴生银、钼",
+          "area": "",
+          "stage": "采矿权与探矿权",
+          "coop": "股权合作，可洽谈",
+          "summary": "项目位于秘鲁南部，矿种为铜、金，伴生银、钼。详细资料在洽谈时提供。",
+          "facts": [
+            [
+              "所在位置",
+              "秘鲁南部"
+            ],
+            [
+              "矿种",
+              "铜、金，伴生银、钼"
+            ],
+            [
+              "矿权与阶段",
+              "采矿权与探矿权"
+            ],
+            [
+              "合作方式",
+              "股权合作，可洽谈"
+            ],
+            [
+              "项目资料",
+              "洽谈时提供"
+            ]
+          ],
+          "highlights": [],
+          "sections": []
+        },
+        "en": {
+          "name": "Southern Peru Copper–Gold Project",
+          "country": "Peru",
+          "mineral": "Copper and gold, with silver and molybdenum",
+          "area": "",
+          "stage": "Mining and exploration rights",
+          "coop": "Equity partnership, open to discussion",
+          "summary": "The project is in southern Peru. Commodity: copper and gold, with silver and molybdenum. Detailed information is provided during discussions.",
+          "facts": [
+            [
+              "Location",
+              "Southern Peru"
+            ],
+            [
+              "Commodity",
+              "Copper and gold, with silver and molybdenum"
+            ],
+            [
+              "Tenure and stage",
+              "Mining and exploration rights"
+            ],
+            [
+              "Deal structure",
+              "Equity partnership, open to discussion"
+            ],
+            [
+              "Project information",
+              "Provided during discussions"
+            ]
+          ],
+          "highlights": [],
+          "sections": []
+        }
+      },
+      "coverOnly": true
+    },
+    {
+      "slug": "guyana-gold",
+      "region": "south-america",
+      "symbols": [
+        "Au"
+      ],
+      "images": 1,
+      "brief": true,
+      "coord": [
+        6.8,
+        -59.8
+      ],
+      "t": {
+        "zh-cn": {
+          "name": "圭亚那金矿项目",
+          "country": "圭亚那",
+          "mineral": "金",
+          "area": "",
+          "stage": "采矿许可",
+          "coop": "合作方式可洽谈",
+          "summary": "项目位于圭亚那西北部，矿种为金。详细资料在洽谈时提供。",
+          "facts": [
+            [
+              "所在位置",
+              "圭亚那西北部"
+            ],
+            [
+              "矿种",
+              "金"
+            ],
+            [
+              "矿权与阶段",
+              "采矿许可"
+            ],
+            [
+              "合作方式",
+              "合作方式可洽谈"
+            ],
+            [
+              "项目资料",
+              "洽谈时提供"
+            ]
+          ],
+          "highlights": [],
+          "sections": []
+        },
+        "en": {
+          "name": "Guyana Gold Project",
+          "country": "Guyana",
+          "mineral": "Gold",
+          "area": "",
+          "stage": "Mining permits",
+          "coop": "Open to discussion",
+          "summary": "The project is in north-western Guyana. Commodity: gold. Detailed information is provided during discussions.",
+          "facts": [
+            [
+              "Location",
+              "North-western Guyana"
+            ],
+            [
+              "Commodity",
+              "Gold"
+            ],
+            [
+              "Tenure and stage",
+              "Mining permits"
+            ],
+            [
+              "Deal structure",
+              "Open to discussion"
+            ],
+            [
+              "Project information",
+              "Provided during discussions"
+            ]
+          ],
+          "highlights": [],
+          "sections": []
+        }
+      },
+      "coverOnly": true
+    },
+    {
+      "slug": "brazil-mato-grosso-gold",
+      "region": "south-america",
+      "symbols": [
+        "Au"
+      ],
+      "images": 1,
+      "brief": true,
+      "coord": [
+        -15.8,
+        -56.5
+      ],
+      "t": {
+        "zh-cn": {
+          "name": "巴西马托格罗索州南部金矿项目",
+          "country": "巴西",
+          "mineral": "金",
+          "area": "",
+          "stage": "采矿许可，在产",
+          "coop": "合作方式可洽谈",
+          "summary": "项目位于巴西，马托格罗索州南部，矿种为金。详细资料在洽谈时提供。",
+          "facts": [
+            [
+              "所在位置",
+              "巴西，马托格罗索州南部"
+            ],
+            [
+              "矿种",
+              "金"
+            ],
+            [
+              "矿权与阶段",
+              "采矿许可，在产"
+            ],
+            [
+              "合作方式",
+              "合作方式可洽谈"
+            ],
+            [
+              "项目资料",
+              "洽谈时提供"
+            ]
+          ],
+          "highlights": [],
+          "sections": []
+        },
+        "en": {
+          "name": "Southern Mato Grosso Gold Project, Brazil",
+          "country": "Brazil",
+          "mineral": "Gold",
+          "area": "",
+          "stage": "Mining permits, in production",
+          "coop": "Open to discussion",
+          "summary": "The project is in Southern Mato Grosso, Brazil. Commodity: gold. Detailed information is provided during discussions.",
+          "facts": [
+            [
+              "Location",
+              "Southern Mato Grosso, Brazil"
+            ],
+            [
+              "Commodity",
+              "Gold"
+            ],
+            [
+              "Tenure and stage",
+              "Mining permits, in production"
+            ],
+            [
+              "Deal structure",
+              "Open to discussion"
+            ],
+            [
+              "Project information",
+              "Provided during discussions"
+            ]
+          ],
+          "highlights": [],
+          "sections": []
+        }
+      },
+      "coverOnly": true
+    },
+    {
+      "slug": "brazil-mato-grosso-northwest-gold",
+      "region": "south-america",
+      "symbols": [
+        "Au"
+      ],
+      "images": 1,
+      "brief": true,
+      "coord": [
+        -10.5,
+        -58.5
+      ],
+      "t": {
+        "zh-cn": {
+          "name": "巴西马托格罗索州西北部金矿项目",
+          "country": "巴西",
+          "mineral": "金",
+          "area": "",
+          "stage": "已取得采矿许可",
+          "coop": "合作方式可洽谈",
+          "summary": "项目位于巴西，马托格罗索州西北部，矿种为金。详细资料在洽谈时提供。",
+          "facts": [
+            [
+              "所在位置",
+              "巴西，马托格罗索州西北部"
+            ],
+            [
+              "矿种",
+              "金"
+            ],
+            [
+              "矿权与阶段",
+              "已取得采矿许可"
+            ],
+            [
+              "合作方式",
+              "合作方式可洽谈"
+            ],
+            [
+              "项目资料",
+              "洽谈时提供"
+            ]
+          ],
+          "highlights": [],
+          "sections": []
+        },
+        "en": {
+          "name": "North-western Mato Grosso Gold Project, Brazil",
+          "country": "Brazil",
+          "mineral": "Gold",
+          "area": "",
+          "stage": "Mining permits granted",
+          "coop": "Open to discussion",
+          "summary": "The project is in North-western Mato Grosso, Brazil. Commodity: gold. Detailed information is provided during discussions.",
+          "facts": [
+            [
+              "Location",
+              "North-western Mato Grosso, Brazil"
+            ],
+            [
+              "Commodity",
+              "Gold"
+            ],
+            [
+              "Tenure and stage",
+              "Mining permits granted"
+            ],
+            [
+              "Deal structure",
+              "Open to discussion"
+            ],
+            [
+              "Project information",
+              "Provided during discussions"
+            ]
+          ],
+          "highlights": [],
+          "sections": []
+        }
+      },
+      "coverOnly": true
+    },
+    {
+      "slug": "brazil-tocantins-gold",
+      "region": "south-america",
+      "symbols": [
+        "Au"
+      ],
+      "images": 1,
+      "brief": true,
+      "coord": [
+        -11.3,
+        -47.8
+      ],
+      "t": {
+        "zh-cn": {
+          "name": "巴西托坎廷斯州金矿项目",
+          "country": "巴西",
+          "mineral": "金",
+          "area": "",
+          "stage": "开采权与勘探权，在产",
+          "coop": "合作方式可洽谈",
+          "summary": "项目位于巴西，托坎廷斯州，矿种为金。详细资料在洽谈时提供。",
+          "facts": [
+            [
+              "所在位置",
+              "巴西，托坎廷斯州"
+            ],
+            [
+              "矿种",
+              "金"
+            ],
+            [
+              "矿权与阶段",
+              "开采权与勘探权，在产"
+            ],
+            [
+              "合作方式",
+              "合作方式可洽谈"
+            ],
+            [
+              "项目资料",
+              "洽谈时提供"
+            ]
+          ],
+          "highlights": [],
+          "sections": []
+        },
+        "en": {
+          "name": "Tocantins Gold Project, Brazil",
+          "country": "Brazil",
+          "mineral": "Gold",
+          "area": "",
+          "stage": "Mining and exploration rights, in production",
+          "coop": "Open to discussion",
+          "summary": "The project is in Tocantins, Brazil. Commodity: gold. Detailed information is provided during discussions.",
+          "facts": [
+            [
+              "Location",
+              "Tocantins, Brazil"
+            ],
+            [
+              "Commodity",
+              "Gold"
+            ],
+            [
+              "Tenure and stage",
+              "Mining and exploration rights, in production"
+            ],
+            [
+              "Deal structure",
+              "Open to discussion"
+            ],
+            [
+              "Project information",
+              "Provided during discussions"
+            ]
+          ],
+          "highlights": [],
+          "sections": []
+        }
+      },
+      "coverOnly": true
+    },
+    {
+      "slug": "brazil-pernambuco-gold",
+      "region": "south-america",
+      "symbols": [
+        "Au"
+      ],
+      "images": 1,
+      "brief": true,
+      "coord": [
+        -8.3,
+        -38.0
+      ],
+      "t": {
+        "zh-cn": {
+          "name": "巴西伯南布哥州金矿项目",
+          "country": "巴西",
+          "mineral": "金",
+          "area": "",
+          "stage": "试采权",
+          "coop": "合作方式可洽谈",
+          "summary": "项目位于巴西，伯南布哥州，矿种为金。详细资料在洽谈时提供。",
+          "facts": [
+            [
+              "所在位置",
+              "巴西，伯南布哥州"
+            ],
+            [
+              "矿种",
+              "金"
+            ],
+            [
+              "矿权与阶段",
+              "试采权"
+            ],
+            [
+              "合作方式",
+              "合作方式可洽谈"
+            ],
+            [
+              "项目资料",
+              "洽谈时提供"
+            ]
+          ],
+          "highlights": [],
+          "sections": []
+        },
+        "en": {
+          "name": "Pernambuco Gold Project, Brazil",
+          "country": "Brazil",
+          "mineral": "Gold",
+          "area": "",
+          "stage": "Trial mining right",
+          "coop": "Open to discussion",
+          "summary": "The project is in Pernambuco, Brazil. Commodity: gold. Detailed information is provided during discussions.",
+          "facts": [
+            [
+              "Location",
+              "Pernambuco, Brazil"
+            ],
+            [
+              "Commodity",
+              "Gold"
+            ],
+            [
+              "Tenure and stage",
+              "Trial mining right"
+            ],
+            [
+              "Deal structure",
+              "Open to discussion"
+            ],
+            [
+              "Project information",
+              "Provided during discussions"
+            ]
+          ],
+          "highlights": [],
+          "sections": []
+        }
+      },
+      "coverOnly": true
+    },
+    {
+      "slug": "brazil-tungsten",
+      "region": "south-america",
+      "symbols": [
+        "W"
+      ],
+      "images": 1,
+      "brief": true,
+      "coord": [
+        -6.3,
+        -36.8
+      ],
+      "t": {
+        "zh-cn": {
+          "name": "巴西北大河州白钨矿项目",
+          "country": "巴西",
+          "mineral": "钨，伴生钼",
+          "area": "",
+          "stage": "矿权组合",
+          "coop": "合作方式可洽谈",
+          "summary": "项目位于巴西，北大河州，矿种为钨，伴生钼。详细资料在洽谈时提供。",
+          "facts": [
+            [
+              "所在位置",
+              "巴西，北大河州"
+            ],
+            [
+              "矿种",
+              "钨，伴生钼"
+            ],
+            [
+              "矿权与阶段",
+              "矿权组合"
+            ],
+            [
+              "合作方式",
+              "合作方式可洽谈"
+            ],
+            [
+              "项目资料",
+              "洽谈时提供"
+            ]
+          ],
+          "highlights": [],
+          "sections": []
+        },
+        "en": {
+          "name": "Rio Grande do Norte Scheelite Project, Brazil",
+          "country": "Brazil",
+          "mineral": "Tungsten, with molybdenum",
+          "area": "",
+          "stage": "Portfolio of mining titles",
+          "coop": "Open to discussion",
+          "summary": "The project is in Rio Grande do Norte, Brazil. Commodity: tungsten, with molybdenum. Detailed information is provided during discussions.",
+          "facts": [
+            [
+              "Location",
+              "Rio Grande do Norte, Brazil"
+            ],
+            [
+              "Commodity",
+              "Tungsten, with molybdenum"
+            ],
+            [
+              "Tenure and stage",
+              "Portfolio of mining titles"
+            ],
+            [
+              "Deal structure",
+              "Open to discussion"
+            ],
+            [
+              "Project information",
+              "Provided during discussions"
+            ]
+          ],
+          "highlights": [],
+          "sections": []
+        }
+      },
+      "coverOnly": true
+    },
+    {
+      "slug": "brazil-tantalum-niobium",
+      "region": "south-america",
+      "symbols": [
+        "Ta",
+        "Nb"
+      ],
+      "images": 1,
+      "brief": true,
+      "coord": [
+        -7.1,
+        -36.7
+      ],
+      "t": {
+        "zh-cn": {
+          "name": "巴西帕拉伊巴州钽铌多金属矿项目",
+          "country": "巴西",
+          "mineral": "钽、铌等多金属",
+          "area": "",
+          "stage": "开采权",
+          "coop": "合作方式可洽谈",
+          "summary": "项目位于巴西，帕拉伊巴州，矿种为钽、铌等多金属。详细资料在洽谈时提供。",
+          "facts": [
+            [
+              "所在位置",
+              "巴西，帕拉伊巴州"
+            ],
+            [
+              "矿种",
+              "钽、铌等多金属"
+            ],
+            [
+              "矿权与阶段",
+              "开采权"
+            ],
+            [
+              "合作方式",
+              "合作方式可洽谈"
+            ],
+            [
+              "项目资料",
+              "洽谈时提供"
+            ]
+          ],
+          "highlights": [],
+          "sections": []
+        },
+        "en": {
+          "name": "Paraíba Tantalum–Niobium Project, Brazil",
+          "country": "Brazil",
+          "mineral": "Tantalum, niobium and other metals",
+          "area": "",
+          "stage": "Mining rights",
+          "coop": "Open to discussion",
+          "summary": "The project is in Paraíba, Brazil. Commodity: tantalum, niobium and other metals. Detailed information is provided during discussions.",
+          "facts": [
+            [
+              "Location",
+              "Paraíba, Brazil"
+            ],
+            [
+              "Commodity",
+              "Tantalum, niobium and other metals"
+            ],
+            [
+              "Tenure and stage",
+              "Mining rights"
+            ],
+            [
+              "Deal structure",
+              "Open to discussion"
+            ],
+            [
+              "Project information",
+              "Provided during discussions"
+            ]
+          ],
+          "highlights": [],
+          "sections": []
+        }
+      },
+      "coverOnly": true
+    },
+    {
+      "slug": "canada-potash",
+      "region": "north-america",
+      "symbols": [
+        "K"
+      ],
+      "images": 1,
+      "brief": true,
+      "coord": [
+        50.3,
+        -104.3
+      ],
+      "t": {
+        "zh-cn": {
+          "name": "加拿大萨斯喀彻温省钾盐项目",
+          "country": "加拿大",
+          "mineral": "钾盐",
+          "area": "",
+          "stage": "建设阶段",
+          "coop": "投资合作，可洽谈",
+          "summary": "项目位于加拿大，萨斯喀彻温省，矿种为钾盐。详细资料在洽谈时提供。",
+          "facts": [
+            [
+              "所在位置",
+              "加拿大，萨斯喀彻温省"
+            ],
+            [
+              "矿种",
+              "钾盐"
+            ],
+            [
+              "矿权与阶段",
+              "建设阶段"
+            ],
+            [
+              "合作方式",
+              "投资合作，可洽谈"
+            ],
+            [
+              "项目资料",
+              "洽谈时提供"
+            ]
+          ],
+          "highlights": [],
+          "sections": []
+        },
+        "en": {
+          "name": "Saskatchewan Potash Project, Canada",
+          "country": "Canada",
+          "mineral": "Potash",
+          "area": "",
+          "stage": "Under construction",
+          "coop": "Investment partnership, open to discussion",
+          "summary": "The project is in Saskatchewan, Canada. Commodity: potash. Detailed information is provided during discussions.",
+          "facts": [
+            [
+              "Location",
+              "Saskatchewan, Canada"
+            ],
+            [
+              "Commodity",
+              "Potash"
+            ],
+            [
+              "Tenure and stage",
+              "Under construction"
+            ],
+            [
+              "Deal structure",
+              "Investment partnership, open to discussion"
+            ],
+            [
+              "Project information",
+              "Provided during discussions"
+            ]
+          ],
+          "highlights": [],
+          "sections": []
+        }
+      },
+      "coverOnly": true
     },
     {
       "slug": "south-africa-chrome",
@@ -674,6 +1430,750 @@
       }
     },
     {
+      "slug": "guinea-kankan-gold",
+      "region": "africa",
+      "symbols": [
+        "Au"
+      ],
+      "images": 1,
+      "brief": true,
+      "coord": [
+        10.6,
+        -9.5
+      ],
+      "t": {
+        "zh-cn": {
+          "name": "几内亚康坎大区金矿项目",
+          "country": "几内亚",
+          "mineral": "金",
+          "area": "",
+          "stage": "探矿权",
+          "coop": "整体转让或合作",
+          "summary": "项目位于几内亚，康坎大区，矿种为金。详细资料在洽谈时提供。",
+          "facts": [
+            [
+              "所在位置",
+              "几内亚，康坎大区"
+            ],
+            [
+              "矿种",
+              "金"
+            ],
+            [
+              "矿权与阶段",
+              "探矿权"
+            ],
+            [
+              "合作方式",
+              "整体转让或合作"
+            ],
+            [
+              "项目资料",
+              "洽谈时提供"
+            ]
+          ],
+          "highlights": [],
+          "sections": []
+        },
+        "en": {
+          "name": "Kankan Region Gold Project, Guinea",
+          "country": "Guinea",
+          "mineral": "Gold",
+          "area": "",
+          "stage": "Exploration licence",
+          "coop": "Transfer or partnership",
+          "summary": "The project is in Kankan Region, Guinea. Commodity: gold. Detailed information is provided during discussions.",
+          "facts": [
+            [
+              "Location",
+              "Kankan Region, Guinea"
+            ],
+            [
+              "Commodity",
+              "Gold"
+            ],
+            [
+              "Tenure and stage",
+              "Exploration licence"
+            ],
+            [
+              "Deal structure",
+              "Transfer or partnership"
+            ],
+            [
+              "Project information",
+              "Provided during discussions"
+            ]
+          ],
+          "highlights": [],
+          "sections": []
+        }
+      },
+      "coverOnly": true
+    },
+    {
+      "slug": "tanzania-gold",
+      "region": "africa",
+      "symbols": [
+        "Au"
+      ],
+      "images": 1,
+      "brief": true,
+      "coord": [
+        -2.9,
+        32.2
+      ],
+      "t": {
+        "zh-cn": {
+          "name": "坦桑尼亚金矿探矿权组合",
+          "country": "坦桑尼亚",
+          "mineral": "金",
+          "area": "",
+          "stage": "探矿权",
+          "coop": "矿权转让",
+          "summary": "项目位于坦桑尼亚，盖塔等金矿产区，矿种为金。详细资料在洽谈时提供。",
+          "facts": [
+            [
+              "所在位置",
+              "坦桑尼亚，盖塔等金矿产区"
+            ],
+            [
+              "矿种",
+              "金"
+            ],
+            [
+              "矿权与阶段",
+              "探矿权"
+            ],
+            [
+              "合作方式",
+              "矿权转让"
+            ],
+            [
+              "项目资料",
+              "洽谈时提供"
+            ]
+          ],
+          "highlights": [],
+          "sections": []
+        },
+        "en": {
+          "name": "Tanzania Gold Prospecting Licence Portfolio",
+          "country": "Tanzania",
+          "mineral": "Gold",
+          "area": "",
+          "stage": "Prospecting licences",
+          "coop": "Licence transfer",
+          "summary": "The project is in Geita and other gold districts, Tanzania. Commodity: gold. Detailed information is provided during discussions.",
+          "facts": [
+            [
+              "Location",
+              "Geita and other gold districts, Tanzania"
+            ],
+            [
+              "Commodity",
+              "Gold"
+            ],
+            [
+              "Tenure and stage",
+              "Prospecting licences"
+            ],
+            [
+              "Deal structure",
+              "Licence transfer"
+            ],
+            [
+              "Project information",
+              "Provided during discussions"
+            ]
+          ],
+          "highlights": [],
+          "sections": []
+        }
+      },
+      "coverOnly": true
+    },
+    {
+      "slug": "zimbabwe-gold",
+      "region": "africa",
+      "symbols": [
+        "Au"
+      ],
+      "images": 1,
+      "brief": true,
+      "coord": [
+        -20.1,
+        28.6
+      ],
+      "t": {
+        "zh-cn": {
+          "name": "津巴布韦布拉瓦约金矿项目",
+          "country": "津巴布韦",
+          "mineral": "金",
+          "area": "",
+          "stage": "采矿权",
+          "coop": "合作开发",
+          "summary": "项目位于津巴布韦，布拉瓦约，矿种为金。详细资料在洽谈时提供。",
+          "facts": [
+            [
+              "所在位置",
+              "津巴布韦，布拉瓦约"
+            ],
+            [
+              "矿种",
+              "金"
+            ],
+            [
+              "矿权与阶段",
+              "采矿权"
+            ],
+            [
+              "合作方式",
+              "合作开发"
+            ],
+            [
+              "项目资料",
+              "洽谈时提供"
+            ]
+          ],
+          "highlights": [],
+          "sections": []
+        },
+        "en": {
+          "name": "Bulawayo Gold Project, Zimbabwe",
+          "country": "Zimbabwe",
+          "mineral": "Gold",
+          "area": "",
+          "stage": "Mining right",
+          "coop": "Development partnership",
+          "summary": "The project is in Bulawayo, Zimbabwe. Commodity: gold. Detailed information is provided during discussions.",
+          "facts": [
+            [
+              "Location",
+              "Bulawayo, Zimbabwe"
+            ],
+            [
+              "Commodity",
+              "Gold"
+            ],
+            [
+              "Tenure and stage",
+              "Mining right"
+            ],
+            [
+              "Deal structure",
+              "Development partnership"
+            ],
+            [
+              "Project information",
+              "Provided during discussions"
+            ]
+          ],
+          "highlights": [],
+          "sections": []
+        }
+      },
+      "coverOnly": true
+    },
+    {
+      "slug": "zambia-iron",
+      "region": "africa",
+      "symbols": [
+        "Fe",
+        "Cu"
+      ],
+      "images": 1,
+      "brief": true,
+      "coord": [
+        -13.4,
+        25.8
+      ],
+      "t": {
+        "zh-cn": {
+          "name": "赞比亚西北省铁矿项目",
+          "country": "赞比亚",
+          "mineral": "铁、铜",
+          "area": "",
+          "stage": "采矿权",
+          "coop": "整体转让",
+          "summary": "项目位于赞比亚，西北省，矿种为铁、铜。详细资料在洽谈时提供。",
+          "facts": [
+            [
+              "所在位置",
+              "赞比亚，西北省"
+            ],
+            [
+              "矿种",
+              "铁、铜"
+            ],
+            [
+              "矿权与阶段",
+              "采矿权"
+            ],
+            [
+              "合作方式",
+              "整体转让"
+            ],
+            [
+              "项目资料",
+              "洽谈时提供"
+            ]
+          ],
+          "highlights": [],
+          "sections": []
+        },
+        "en": {
+          "name": "North-Western Province Iron Ore Project, Zambia",
+          "country": "Zambia",
+          "mineral": "Iron and copper",
+          "area": "",
+          "stage": "Mining right",
+          "coop": "Transfer",
+          "summary": "The project is in North-Western Province, Zambia. Commodity: iron and copper. Detailed information is provided during discussions.",
+          "facts": [
+            [
+              "Location",
+              "North-Western Province, Zambia"
+            ],
+            [
+              "Commodity",
+              "Iron and copper"
+            ],
+            [
+              "Tenure and stage",
+              "Mining right"
+            ],
+            [
+              "Deal structure",
+              "Transfer"
+            ],
+            [
+              "Project information",
+              "Provided during discussions"
+            ]
+          ],
+          "highlights": [],
+          "sections": []
+        }
+      },
+      "coverOnly": true
+    },
+    {
+      "slug": "zambia-rare-earth",
+      "region": "africa",
+      "symbols": [
+        "REE"
+      ],
+      "images": 1,
+      "brief": true,
+      "coord": [
+        -12.0,
+        32.0
+      ],
+      "t": {
+        "zh-cn": {
+          "name": "赞比亚稀土矿项目",
+          "country": "赞比亚",
+          "mineral": "稀土",
+          "area": "",
+          "stage": "采矿权",
+          "coop": "整体转让",
+          "summary": "项目位于赞比亚东部，矿种为稀土。详细资料在洽谈时提供。",
+          "facts": [
+            [
+              "所在位置",
+              "赞比亚东部"
+            ],
+            [
+              "矿种",
+              "稀土"
+            ],
+            [
+              "矿权与阶段",
+              "采矿权"
+            ],
+            [
+              "合作方式",
+              "整体转让"
+            ],
+            [
+              "项目资料",
+              "洽谈时提供"
+            ]
+          ],
+          "highlights": [],
+          "sections": []
+        },
+        "en": {
+          "name": "Zambia Rare Earth Project",
+          "country": "Zambia",
+          "mineral": "Rare earths",
+          "area": "",
+          "stage": "Mining right",
+          "coop": "Transfer",
+          "summary": "The project is in eastern Zambia. Commodity: rare earths. Detailed information is provided during discussions.",
+          "facts": [
+            [
+              "Location",
+              "Eastern Zambia"
+            ],
+            [
+              "Commodity",
+              "Rare earths"
+            ],
+            [
+              "Tenure and stage",
+              "Mining right"
+            ],
+            [
+              "Deal structure",
+              "Transfer"
+            ],
+            [
+              "Project information",
+              "Provided during discussions"
+            ]
+          ],
+          "highlights": [],
+          "sections": []
+        }
+      },
+      "coverOnly": true
+    },
+    {
+      "slug": "drc-copper-cobalt",
+      "region": "africa",
+      "symbols": [
+        "Cu",
+        "Co"
+      ],
+      "images": 1,
+      "brief": true,
+      "coord": [
+        -10.9,
+        26.5
+      ],
+      "t": {
+        "zh-cn": {
+          "name": "刚果（金）加丹加铜钴矿项目",
+          "country": "刚果（金）",
+          "mineral": "铜、钴",
+          "area": "",
+          "stage": "采矿权",
+          "coop": "整体转让或合作",
+          "summary": "项目位于刚果（金），加丹加地区，矿种为铜、钴。详细资料在洽谈时提供。",
+          "facts": [
+            [
+              "所在位置",
+              "刚果（金），加丹加地区"
+            ],
+            [
+              "矿种",
+              "铜、钴"
+            ],
+            [
+              "矿权与阶段",
+              "采矿权"
+            ],
+            [
+              "合作方式",
+              "整体转让或合作"
+            ],
+            [
+              "项目资料",
+              "洽谈时提供"
+            ]
+          ],
+          "highlights": [],
+          "sections": []
+        },
+        "en": {
+          "name": "Katanga Copper–Cobalt Project, DRC",
+          "country": "DR Congo",
+          "mineral": "Copper and cobalt",
+          "area": "",
+          "stage": "Mining right",
+          "coop": "Transfer or partnership",
+          "summary": "The project is in Katanga, DR Congo. Commodity: copper and cobalt. Detailed information is provided during discussions.",
+          "facts": [
+            [
+              "Location",
+              "Katanga, DR Congo"
+            ],
+            [
+              "Commodity",
+              "Copper and cobalt"
+            ],
+            [
+              "Tenure and stage",
+              "Mining right"
+            ],
+            [
+              "Deal structure",
+              "Transfer or partnership"
+            ],
+            [
+              "Project information",
+              "Provided during discussions"
+            ]
+          ],
+          "highlights": [],
+          "sections": []
+        }
+      },
+      "coverOnly": true
+    },
+    {
+      "slug": "namibia-copper-gold",
+      "region": "africa",
+      "symbols": [
+        "Cu",
+        "Au",
+        "Mo"
+      ],
+      "images": 1,
+      "brief": true,
+      "coord": [
+        -18.5,
+        13.8
+      ],
+      "t": {
+        "zh-cn": {
+          "name": "纳米比亚库内内地区铜金钼矿项目",
+          "country": "纳米比亚",
+          "mineral": "铜、金、钼",
+          "area": "",
+          "stage": "采矿权与探矿权",
+          "coop": "整体转让",
+          "summary": "项目位于纳米比亚，库内内地区，矿种为铜、金、钼。详细资料在洽谈时提供。",
+          "facts": [
+            [
+              "所在位置",
+              "纳米比亚，库内内地区"
+            ],
+            [
+              "矿种",
+              "铜、金、钼"
+            ],
+            [
+              "矿权与阶段",
+              "采矿权与探矿权"
+            ],
+            [
+              "合作方式",
+              "整体转让"
+            ],
+            [
+              "项目资料",
+              "洽谈时提供"
+            ]
+          ],
+          "highlights": [],
+          "sections": []
+        },
+        "en": {
+          "name": "Kunene Copper–Gold–Molybdenum Project, Namibia",
+          "country": "Namibia",
+          "mineral": "Copper, gold and molybdenum",
+          "area": "",
+          "stage": "Mining and exploration rights",
+          "coop": "Transfer",
+          "summary": "The project is in Kunene Region, Namibia. Commodity: copper, gold and molybdenum. Detailed information is provided during discussions.",
+          "facts": [
+            [
+              "Location",
+              "Kunene Region, Namibia"
+            ],
+            [
+              "Commodity",
+              "Copper, gold and molybdenum"
+            ],
+            [
+              "Tenure and stage",
+              "Mining and exploration rights"
+            ],
+            [
+              "Deal structure",
+              "Transfer"
+            ],
+            [
+              "Project information",
+              "Provided during discussions"
+            ]
+          ],
+          "highlights": [],
+          "sections": []
+        }
+      },
+      "coverOnly": true
+    },
+    {
+      "slug": "namibia-rare-metals",
+      "region": "africa",
+      "symbols": [
+        "REE",
+        "Ta",
+        "Mn"
+      ],
+      "images": 1,
+      "brief": true,
+      "coord": [
+        -21.5,
+        16.0
+      ],
+      "t": {
+        "zh-cn": {
+          "name": "纳米比亚稀土、钽铌、锰矿权组合",
+          "country": "纳米比亚",
+          "mineral": "稀土、钽铌、锰",
+          "area": "",
+          "stage": "采矿权",
+          "coop": "转让或合作",
+          "summary": "项目位于纳米比亚，矿种为稀土、钽铌、锰。详细资料在洽谈时提供。",
+          "facts": [
+            [
+              "所在位置",
+              "纳米比亚"
+            ],
+            [
+              "矿种",
+              "稀土、钽铌、锰"
+            ],
+            [
+              "矿权与阶段",
+              "采矿权"
+            ],
+            [
+              "合作方式",
+              "转让或合作"
+            ],
+            [
+              "项目资料",
+              "洽谈时提供"
+            ]
+          ],
+          "highlights": [],
+          "sections": []
+        },
+        "en": {
+          "name": "Namibia Rare Earth, Tantalum–Niobium and Manganese Portfolio",
+          "country": "Namibia",
+          "mineral": "Rare earths, tantalum–niobium and manganese",
+          "area": "",
+          "stage": "Mining rights",
+          "coop": "Transfer or partnership",
+          "summary": "The project is in Namibia. Commodity: rare earths, tantalum–niobium and manganese. Detailed information is provided during discussions.",
+          "facts": [
+            [
+              "Location",
+              "Namibia"
+            ],
+            [
+              "Commodity",
+              "Rare earths, tantalum–niobium and manganese"
+            ],
+            [
+              "Tenure and stage",
+              "Mining rights"
+            ],
+            [
+              "Deal structure",
+              "Transfer or partnership"
+            ],
+            [
+              "Project information",
+              "Provided during discussions"
+            ]
+          ],
+          "highlights": [],
+          "sections": []
+        }
+      },
+      "coverOnly": true
+    },
+    {
+      "slug": "madagascar-graphite",
+      "region": "africa",
+      "symbols": [
+        "C"
+      ],
+      "images": 1,
+      "brief": true,
+      "coord": [
+        -23.7,
+        44.9
+      ],
+      "t": {
+        "zh-cn": {
+          "name": "马达加斯加石墨矿项目",
+          "country": "马达加斯加",
+          "mineral": "石墨",
+          "area": "",
+          "stage": "采矿权",
+          "coop": "合作开发",
+          "summary": "项目位于马达加斯加，图利亚拉省，矿种为石墨。详细资料在洽谈时提供。",
+          "facts": [
+            [
+              "所在位置",
+              "马达加斯加，图利亚拉省"
+            ],
+            [
+              "矿种",
+              "石墨"
+            ],
+            [
+              "矿权与阶段",
+              "采矿权"
+            ],
+            [
+              "合作方式",
+              "合作开发"
+            ],
+            [
+              "项目资料",
+              "洽谈时提供"
+            ]
+          ],
+          "highlights": [],
+          "sections": []
+        },
+        "en": {
+          "name": "Toliara Graphite Project, Madagascar",
+          "country": "Madagascar",
+          "mineral": "Graphite",
+          "area": "",
+          "stage": "Mining rights",
+          "coop": "Development partnership",
+          "summary": "The project is in Toliara Province, Madagascar. Commodity: graphite. Detailed information is provided during discussions.",
+          "facts": [
+            [
+              "Location",
+              "Toliara Province, Madagascar"
+            ],
+            [
+              "Commodity",
+              "Graphite"
+            ],
+            [
+              "Tenure and stage",
+              "Mining rights"
+            ],
+            [
+              "Deal structure",
+              "Development partnership"
+            ],
+            [
+              "Project information",
+              "Provided during discussions"
+            ]
+          ],
+          "highlights": [],
+          "sections": []
+        }
+      },
+      "coverOnly": true
+    },
+    {
       "slug": "kyrgyzstan-gold",
       "region": "central-asia",
       "symbols": [
@@ -844,6 +2344,501 @@
           ]
         }
       }
+    },
+    {
+      "slug": "kyrgyzstan-gold-antimony",
+      "region": "central-asia",
+      "symbols": [
+        "Au",
+        "Sb"
+      ],
+      "images": 1,
+      "brief": true,
+      "coord": [
+        41.5,
+        74.5
+      ],
+      "t": {
+        "zh-cn": {
+          "name": "吉尔吉斯斯坦金锑矿项目",
+          "country": "吉尔吉斯斯坦",
+          "mineral": "金、锑，伴生银",
+          "area": "",
+          "stage": "采矿权",
+          "coop": "整体转让",
+          "summary": "项目位于吉尔吉斯斯坦，矿种为金、锑，伴生银。详细资料在洽谈时提供。",
+          "facts": [
+            [
+              "所在位置",
+              "吉尔吉斯斯坦"
+            ],
+            [
+              "矿种",
+              "金、锑，伴生银"
+            ],
+            [
+              "矿权与阶段",
+              "采矿权"
+            ],
+            [
+              "合作方式",
+              "整体转让"
+            ],
+            [
+              "项目资料",
+              "洽谈时提供"
+            ]
+          ],
+          "highlights": [],
+          "sections": []
+        },
+        "en": {
+          "name": "Kyrgyzstan Gold–Antimony Project",
+          "country": "Kyrgyzstan",
+          "mineral": "Gold and antimony, with silver",
+          "area": "",
+          "stage": "Mining right",
+          "coop": "Transfer",
+          "summary": "The project is in Kyrgyzstan. Commodity: gold and antimony, with silver. Detailed information is provided during discussions.",
+          "facts": [
+            [
+              "Location",
+              "Kyrgyzstan"
+            ],
+            [
+              "Commodity",
+              "Gold and antimony, with silver"
+            ],
+            [
+              "Tenure and stage",
+              "Mining right"
+            ],
+            [
+              "Deal structure",
+              "Transfer"
+            ],
+            [
+              "Project information",
+              "Provided during discussions"
+            ]
+          ],
+          "highlights": [],
+          "sections": []
+        }
+      },
+      "coverOnly": true
+    },
+    {
+      "slug": "kyrgyzstan-osh-gold-cobalt",
+      "region": "central-asia",
+      "symbols": [
+        "Au",
+        "Co"
+      ],
+      "images": 1,
+      "brief": true,
+      "coord": [
+        40.3,
+        73.2
+      ],
+      "t": {
+        "zh-cn": {
+          "name": "吉尔吉斯斯坦奥什州金钴矿项目",
+          "country": "吉尔吉斯斯坦",
+          "mineral": "金、钴、银、铜",
+          "area": "",
+          "stage": "采矿权",
+          "coop": "整体转让",
+          "summary": "项目位于吉尔吉斯斯坦，奥什州，矿种为金、钴、银、铜。详细资料在洽谈时提供。",
+          "facts": [
+            [
+              "所在位置",
+              "吉尔吉斯斯坦，奥什州"
+            ],
+            [
+              "矿种",
+              "金、钴、银、铜"
+            ],
+            [
+              "矿权与阶段",
+              "采矿权"
+            ],
+            [
+              "合作方式",
+              "整体转让"
+            ],
+            [
+              "项目资料",
+              "洽谈时提供"
+            ]
+          ],
+          "highlights": [],
+          "sections": []
+        },
+        "en": {
+          "name": "Osh Region Gold–Cobalt Project, Kyrgyzstan",
+          "country": "Kyrgyzstan",
+          "mineral": "Gold, cobalt, silver and copper",
+          "area": "",
+          "stage": "Mining right",
+          "coop": "Transfer",
+          "summary": "The project is in Osh Region, Kyrgyzstan. Commodity: gold, cobalt, silver and copper. Detailed information is provided during discussions.",
+          "facts": [
+            [
+              "Location",
+              "Osh Region, Kyrgyzstan"
+            ],
+            [
+              "Commodity",
+              "Gold, cobalt, silver and copper"
+            ],
+            [
+              "Tenure and stage",
+              "Mining right"
+            ],
+            [
+              "Deal structure",
+              "Transfer"
+            ],
+            [
+              "Project information",
+              "Provided during discussions"
+            ]
+          ],
+          "highlights": [],
+          "sections": []
+        }
+      },
+      "coverOnly": true
+    },
+    {
+      "slug": "mongolia-lead-zinc",
+      "region": "mongolia",
+      "symbols": [
+        "Pb",
+        "Zn"
+      ],
+      "images": 1,
+      "brief": true,
+      "coord": [
+        47.5,
+        107.0
+      ],
+      "t": {
+        "zh-cn": {
+          "name": "蒙古铅锌多金属矿项目",
+          "country": "蒙古",
+          "mineral": "铅、锌，伴生银、铜",
+          "area": "",
+          "stage": "采矿权",
+          "coop": "项目收购，可洽谈",
+          "summary": "项目位于蒙古，矿种为铅、锌，伴生银、铜。详细资料在洽谈时提供。",
+          "facts": [
+            [
+              "所在位置",
+              "蒙古"
+            ],
+            [
+              "矿种",
+              "铅、锌，伴生银、铜"
+            ],
+            [
+              "矿权与阶段",
+              "采矿权"
+            ],
+            [
+              "合作方式",
+              "项目收购，可洽谈"
+            ],
+            [
+              "项目资料",
+              "洽谈时提供"
+            ]
+          ],
+          "highlights": [],
+          "sections": []
+        },
+        "en": {
+          "name": "Mongolia Lead–Zinc Polymetallic Project",
+          "country": "Mongolia",
+          "mineral": "Lead and zinc, with silver and copper",
+          "area": "",
+          "stage": "Mining right",
+          "coop": "Acquisition, open to discussion",
+          "summary": "The project is in Mongolia. Commodity: lead and zinc, with silver and copper. Detailed information is provided during discussions.",
+          "facts": [
+            [
+              "Location",
+              "Mongolia"
+            ],
+            [
+              "Commodity",
+              "Lead and zinc, with silver and copper"
+            ],
+            [
+              "Tenure and stage",
+              "Mining right"
+            ],
+            [
+              "Deal structure",
+              "Acquisition, open to discussion"
+            ],
+            [
+              "Project information",
+              "Provided during discussions"
+            ]
+          ],
+          "highlights": [],
+          "sections": []
+        }
+      },
+      "coverOnly": true
+    },
+    {
+      "slug": "mongolia-coal",
+      "region": "mongolia",
+      "symbols": [
+        "Coal"
+      ],
+      "images": 1,
+      "brief": true,
+      "coord": [
+        44.5,
+        109.5
+      ],
+      "t": {
+        "zh-cn": {
+          "name": "蒙古东戈壁省煤矿项目",
+          "country": "蒙古",
+          "mineral": "无烟煤",
+          "area": "",
+          "stage": "采矿权",
+          "coop": "融资合作",
+          "summary": "项目位于蒙古，东戈壁省，矿种为无烟煤。详细资料在洽谈时提供。",
+          "facts": [
+            [
+              "所在位置",
+              "蒙古，东戈壁省"
+            ],
+            [
+              "矿种",
+              "无烟煤"
+            ],
+            [
+              "矿权与阶段",
+              "采矿权"
+            ],
+            [
+              "合作方式",
+              "融资合作"
+            ],
+            [
+              "项目资料",
+              "洽谈时提供"
+            ]
+          ],
+          "highlights": [],
+          "sections": []
+        },
+        "en": {
+          "name": "Dornogovi Coal Project, Mongolia",
+          "country": "Mongolia",
+          "mineral": "Anthracite",
+          "area": "",
+          "stage": "Mining licences",
+          "coop": "Financing partnership",
+          "summary": "The project is in Dornogovi Province, Mongolia. Commodity: anthracite. Detailed information is provided during discussions.",
+          "facts": [
+            [
+              "Location",
+              "Dornogovi Province, Mongolia"
+            ],
+            [
+              "Commodity",
+              "Anthracite"
+            ],
+            [
+              "Tenure and stage",
+              "Mining licences"
+            ],
+            [
+              "Deal structure",
+              "Financing partnership"
+            ],
+            [
+              "Project information",
+              "Provided during discussions"
+            ]
+          ],
+          "highlights": [],
+          "sections": []
+        }
+      },
+      "coverOnly": true
+    },
+    {
+      "slug": "mongolia-tungsten",
+      "region": "mongolia",
+      "symbols": [
+        "W"
+      ],
+      "images": 1,
+      "brief": true,
+      "coord": [
+        45.6,
+        109.2
+      ],
+      "t": {
+        "zh-cn": {
+          "name": "蒙古东戈壁省钨矿项目",
+          "country": "蒙古",
+          "mineral": "钨",
+          "area": "",
+          "stage": "采矿权",
+          "coop": "整体转让",
+          "summary": "项目位于蒙古，东戈壁省，矿种为钨。详细资料在洽谈时提供。",
+          "facts": [
+            [
+              "所在位置",
+              "蒙古，东戈壁省"
+            ],
+            [
+              "矿种",
+              "钨"
+            ],
+            [
+              "矿权与阶段",
+              "采矿权"
+            ],
+            [
+              "合作方式",
+              "整体转让"
+            ],
+            [
+              "项目资料",
+              "洽谈时提供"
+            ]
+          ],
+          "highlights": [],
+          "sections": []
+        },
+        "en": {
+          "name": "Dornogovi Tungsten Project, Mongolia",
+          "country": "Mongolia",
+          "mineral": "Tungsten",
+          "area": "",
+          "stage": "Mining right",
+          "coop": "Transfer",
+          "summary": "The project is in Dornogovi Province, Mongolia. Commodity: tungsten. Detailed information is provided during discussions.",
+          "facts": [
+            [
+              "Location",
+              "Dornogovi Province, Mongolia"
+            ],
+            [
+              "Commodity",
+              "Tungsten"
+            ],
+            [
+              "Tenure and stage",
+              "Mining right"
+            ],
+            [
+              "Deal structure",
+              "Transfer"
+            ],
+            [
+              "Project information",
+              "Provided during discussions"
+            ]
+          ],
+          "highlights": [],
+          "sections": []
+        }
+      },
+      "coverOnly": true
+    },
+    {
+      "slug": "mongolia-fluorite",
+      "region": "mongolia",
+      "symbols": [
+        "F"
+      ],
+      "images": 1,
+      "brief": true,
+      "coord": [
+        47.6,
+        110.5
+      ],
+      "t": {
+        "zh-cn": {
+          "name": "蒙古肯特省萤石矿项目",
+          "country": "蒙古",
+          "mineral": "萤石",
+          "area": "",
+          "stage": "采矿权",
+          "coop": "整体转让或合作",
+          "summary": "项目位于蒙古，肯特省，矿种为萤石。详细资料在洽谈时提供。",
+          "facts": [
+            [
+              "所在位置",
+              "蒙古，肯特省"
+            ],
+            [
+              "矿种",
+              "萤石"
+            ],
+            [
+              "矿权与阶段",
+              "采矿权"
+            ],
+            [
+              "合作方式",
+              "整体转让或合作"
+            ],
+            [
+              "项目资料",
+              "洽谈时提供"
+            ]
+          ],
+          "highlights": [],
+          "sections": []
+        },
+        "en": {
+          "name": "Khentii Fluorite Project, Mongolia",
+          "country": "Mongolia",
+          "mineral": "Fluorite",
+          "area": "",
+          "stage": "Mining right",
+          "coop": "Transfer or partnership",
+          "summary": "The project is in Khentii Province, Mongolia. Commodity: fluorite. Detailed information is provided during discussions.",
+          "facts": [
+            [
+              "Location",
+              "Khentii Province, Mongolia"
+            ],
+            [
+              "Commodity",
+              "Fluorite"
+            ],
+            [
+              "Tenure and stage",
+              "Mining right"
+            ],
+            [
+              "Deal structure",
+              "Transfer or partnership"
+            ],
+            [
+              "Project information",
+              "Provided during discussions"
+            ]
+          ],
+          "highlights": [],
+          "sections": []
+        }
+      },
+      "coverOnly": true
     },
     {
       "slug": "pakistan-metals",
@@ -1037,6 +3032,170 @@
       }
     },
     {
+      "slug": "indonesia-coal",
+      "region": "southeast-asia",
+      "symbols": [
+        "Coal"
+      ],
+      "images": 1,
+      "brief": true,
+      "coord": [
+        -1.6,
+        103.3
+      ],
+      "t": {
+        "zh-cn": {
+          "name": "印度尼西亚占碑省煤矿项目",
+          "country": "印度尼西亚",
+          "mineral": "煤",
+          "area": "",
+          "stage": "采矿权，在产",
+          "coop": "股权转让",
+          "summary": "项目位于印度尼西亚，占碑省，矿种为煤。详细资料在洽谈时提供。",
+          "facts": [
+            [
+              "所在位置",
+              "印度尼西亚，占碑省"
+            ],
+            [
+              "矿种",
+              "煤"
+            ],
+            [
+              "矿权与阶段",
+              "采矿权，在产"
+            ],
+            [
+              "合作方式",
+              "股权转让"
+            ],
+            [
+              "项目资料",
+              "洽谈时提供"
+            ]
+          ],
+          "highlights": [],
+          "sections": []
+        },
+        "en": {
+          "name": "Jambi Coal Project, Indonesia",
+          "country": "Indonesia",
+          "mineral": "Coal",
+          "area": "",
+          "stage": "Mining rights, in production",
+          "coop": "Equity transfer",
+          "summary": "The project is in Jambi Province, Indonesia. Commodity: coal. Detailed information is provided during discussions.",
+          "facts": [
+            [
+              "Location",
+              "Jambi Province, Indonesia"
+            ],
+            [
+              "Commodity",
+              "Coal"
+            ],
+            [
+              "Tenure and stage",
+              "Mining rights, in production"
+            ],
+            [
+              "Deal structure",
+              "Equity transfer"
+            ],
+            [
+              "Project information",
+              "Provided during discussions"
+            ]
+          ],
+          "highlights": [],
+          "sections": []
+        }
+      },
+      "coverOnly": true
+    },
+    {
+      "slug": "laos-potash",
+      "region": "southeast-asia",
+      "symbols": [
+        "K"
+      ],
+      "images": 1,
+      "brief": true,
+      "coord": [
+        18.2,
+        102.7
+      ],
+      "t": {
+        "zh-cn": {
+          "name": "老挝万象钾盐矿项目",
+          "country": "老挝",
+          "mineral": "钾盐",
+          "area": "",
+          "stage": "采矿权",
+          "coop": "整体转让",
+          "summary": "项目位于老挝，万象，矿种为钾盐。详细资料在洽谈时提供。",
+          "facts": [
+            [
+              "所在位置",
+              "老挝，万象"
+            ],
+            [
+              "矿种",
+              "钾盐"
+            ],
+            [
+              "矿权与阶段",
+              "采矿权"
+            ],
+            [
+              "合作方式",
+              "整体转让"
+            ],
+            [
+              "项目资料",
+              "洽谈时提供"
+            ]
+          ],
+          "highlights": [],
+          "sections": []
+        },
+        "en": {
+          "name": "Vientiane Potash Project, Laos",
+          "country": "Laos",
+          "mineral": "Potash",
+          "area": "",
+          "stage": "Mining right",
+          "coop": "Transfer",
+          "summary": "The project is in Vientiane, Laos. Commodity: potash. Detailed information is provided during discussions.",
+          "facts": [
+            [
+              "Location",
+              "Vientiane, Laos"
+            ],
+            [
+              "Commodity",
+              "Potash"
+            ],
+            [
+              "Tenure and stage",
+              "Mining right"
+            ],
+            [
+              "Deal structure",
+              "Transfer"
+            ],
+            [
+              "Project information",
+              "Provided during discussions"
+            ]
+          ],
+          "highlights": [],
+          "sections": []
+        }
+      },
+      "coverOnly": true
+    },
+    {
       "slug": "guangxi-luchuan-gold",
       "region": "china",
       "symbols": [
@@ -1126,6 +3285,88 @@
             "Mining right currently valid",
             "Located in China, with an established regulatory framework"
           ],
+          "sections": []
+        }
+      }
+    },
+    {
+      "slug": "australia-gold-copper",
+      "region": "oceania",
+      "symbols": [
+        "Au",
+        "Cu"
+      ],
+      "images": 7,
+      "brief": true,
+      "coord": [
+        -20.0,
+        133.5
+      ],
+      "t": {
+        "zh-cn": {
+          "name": "澳大利亚北领地金矿、铜矿项目",
+          "country": "澳大利亚",
+          "mineral": "金、铜",
+          "area": "",
+          "stage": "探矿权",
+          "coop": "股权合作，可洽谈",
+          "summary": "项目位于澳大利亚，北领地，矿种为金、铜。详细资料在洽谈时提供。",
+          "facts": [
+            [
+              "所在位置",
+              "澳大利亚，北领地"
+            ],
+            [
+              "矿种",
+              "金、铜"
+            ],
+            [
+              "矿权与阶段",
+              "探矿权"
+            ],
+            [
+              "合作方式",
+              "股权合作，可洽谈"
+            ],
+            [
+              "项目资料",
+              "洽谈时提供"
+            ]
+          ],
+          "highlights": [],
+          "sections": []
+        },
+        "en": {
+          "name": "Northern Territory Gold and Copper Projects, Australia",
+          "country": "Australia",
+          "mineral": "Gold and copper",
+          "area": "",
+          "stage": "Exploration licences",
+          "coop": "Equity partnership, open to discussion",
+          "summary": "The project is in Northern Territory, Australia. Commodity: gold and copper. Detailed information is provided during discussions.",
+          "facts": [
+            [
+              "Location",
+              "Northern Territory, Australia"
+            ],
+            [
+              "Commodity",
+              "Gold and copper"
+            ],
+            [
+              "Tenure and stage",
+              "Exploration licences"
+            ],
+            [
+              "Deal structure",
+              "Equity partnership, open to discussion"
+            ],
+            [
+              "Project information",
+              "Provided during discussions"
+            ]
+          ],
+          "highlights": [],
           "sections": []
         }
       }

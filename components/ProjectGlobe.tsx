@@ -299,7 +299,8 @@ function Scene({ labels, still, mobile }: { labels: React.RefObject<HTMLDivEleme
         const y = (-tmp.a.y * 0.5 + 0.5) * size.height;
         el.style.transform = `translate(${x.toFixed(1)}px, ${y.toFixed(1)}px) translate(14px, -50%)`;
         el.style.opacity = String(
-          Math.max(0, Math.min(1, (facing - 0.12) * 6)) * (0.3 + 0.7 * a) * Math.max(0, (st.intro - 0.7) * 3.4) * fade,
+          // 没有照片的简要项目平时不显示文字，只有被选中的地区或项目才显示
+          Math.max(0, Math.min(1, (facing - 0.12) * 6)) * (0.3 + 0.7 * a) * Math.max(0, (st.intro - 0.7) * 3.4) * fade * ((p.images > 0 && !p.coverOnly) || focus === p ? 1 : 0),
         );
       }
     });

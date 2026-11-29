@@ -113,12 +113,39 @@ export type Project = {
   images: number;
   /** 现场视频的数量（没有就不写）。文件为 v01.mp4、v02.mp4…，同名 .jpg 是封面 */
   videos?: number;
+  /** 简要项目：只公开国家、地区、矿种、矿权和合作方式，没有面积和详细资料 */
+  brief?: boolean;
+  /** 只有一张封面图，不进入地球巡游和首页精选 */
+  coverOnly?: boolean;
   coord: number[];
   t: Record<PLang, ProjectBody>;
 };
 
 export const projects = projectData.projects as unknown as Project[];
+/** 有现场照片的项目：首页、地球巡览和地球上的文字标签只用这些，其余在项目库的列表里 */
+export const featured = projects.filter((p) => p.images > 0 && !p.coverOnly);
 export const regions = projectData.regions as Record<string, Record<PLang, string>>;
 export const projectBySlug = (slug: string) => projects.find((p) => p.slug === slug);
 export const projectImage = (p: Project, n: number) => `/projects/${p.slug}/${String(n).padStart(2, '0')}.jpg`;
 export const projectVideo = (p: Project, n: number) => `/projects/${p.slug}/v${String(n).padStart(2, '0')}`;
+
+/* ---------- 团队成员与活动动态：目前只有简中、繁中、英文三种，其余语言显示英文 ---------- */
+export type Member = { name: string; title: string; photos: string[]; sections: { h: string; p: string[] }[] };
+export type Team = { label: string; members: Member[] };
+export type NewsItem = {
+  date: string;
+  place: string;
+  title: string;
+  lead: string;
+  cover: string;
+  facts: { k: string; v: string }[];
+  blocks: { h: string; p: string[] }[];
+  photos: { src: string; cap: string }[];
+};
+export type News = { label: string; items: NewsItem[] };
+const teamData = (siteData as unknown as { team: Record<string, Team> }).team;
+const newsData = (siteData as unknown as { news: Record<string, News> }).news;
+/** 这两块内容实际使用的语言 */
+export const extraLang = (l: Lang) => (l in teamData ? l : 'en');
+export const team = (l: Lang) => teamData[extraLang(l)];
+export const news = (l: Lang) => newsData[extraLang(l)];

@@ -4,7 +4,7 @@ import Link from 'next/link';
 import { useEffect, useRef, useState } from 'react';
 import type { Lang } from '../lib/content';
 import { ELEMENTS, more } from '../lib/content-more';
-import { about, ui } from '../lib/site';
+import { about, extraLang, team, ui } from '../lib/site';
 import { view } from '../lib/store';
 import Label from './Label';
 import PageHero from './PageHero';
@@ -15,6 +15,7 @@ const STEPS = 4; // 跟钻那一段里依次出现的小节数
 export default function AboutView({ lang }: { lang: Lang }) {
   const a = about[lang];
   const m = more[lang];
+  const tm = team(lang);
   const steps = a.sections.slice(0, STEPS);
   // 前几节的第一段已经放进跟钻那一段，正文里只接着写余下的内容
   const rest = a.sections
@@ -140,13 +141,46 @@ export default function AboutView({ lang }: { lang: Lang }) {
         <div data-reveal>
           <Label>{a.ceoLabel}</Label>
         </div>
-        <div className="ceo" data-reveal>
-          <h2>{a.ceoName}</h2>
-          <p className="ceo-title">{a.ceoTitle}</p>
-          {a.ceoBio.map((x) => (
-            <p key={x}>{x}</p>
-          ))}
+        <article className="member" data-reveal>
+          <div className="member-photos">
+            <img src="/team/ceo-office.jpg" alt={a.ceoName} loading="lazy" style={{ objectPosition: '62% 50%' }} />
+          </div>
+          <div className="ceo">
+            <h2>{a.ceoName}</h2>
+            <p className="ceo-title">{a.ceoTitle}</p>
+            {a.ceoBio.map((x) => (
+              <p key={x}>{x}</p>
+            ))}
+          </div>
+        </article>
+      </section>
+
+      {/* 团队成员：照片在左，简介在右 */}
+      <section className="pd-block" lang={extraLang(lang) === lang ? undefined : 'en'}>
+        <div data-reveal>
+          <Label>{tm.label}</Label>
         </div>
+        {tm.members.map((mb) => (
+          <article className="member" key={mb.name} data-reveal>
+            <div className="member-photos">
+              {mb.photos.map((src) => (
+                <img key={src} src={src} alt={mb.name} loading="lazy" />
+              ))}
+            </div>
+            <div className="ceo">
+              <h2>{mb.name}</h2>
+              <p className="ceo-title">{mb.title}</p>
+              {mb.sections.map((s) => (
+                <div className="member-sec" key={s.h || 'intro'}>
+                  {s.h && <h3>{s.h}</h3>}
+                  {s.p.map((x) => (
+                    <p key={x}>{x}</p>
+                  ))}
+                </div>
+              ))}
+            </div>
+          </article>
+        ))}
       </section>
 
       <section className="cpage-back">

@@ -7,7 +7,7 @@ import { content, HTML_LANG, LANGS, MAIL, TEL, type Lang } from '../lib/content'
 import { contactPage, ELEMENTS, more } from '../lib/content-more';
 import { view } from '../lib/store';
 import { pageText } from '../lib/legal';
-import { about, home as homeText, projectBySlug, projects, projLang, projText, summit, ui } from '../lib/site';
+import { about, featured, home as homeText, projectBySlug, projLang, projText, summit, ui } from '../lib/site';
 import AboutView from './AboutView';
 import ContactView from './ContactView';
 import ProjectsView, { ProjectCard } from './ProjectsView';
@@ -519,7 +519,7 @@ export default function Site({ initial, page = 'home', slug }: { initial: Lang; 
             </div>
           </div>
           <div className="pgrid" lang={projLang(lang) === lang ? undefined : 'en'}>
-            {projects.map((p, i) => (
+            {featured.slice(0, 6).map((p, i) => (
               <ProjectCard key={p.slug} p={p} lang={lang} delay={(i % 3) * 0.08} />
             ))}
           </div>
