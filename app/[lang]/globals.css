@@ -3804,3 +3804,240 @@ img.zsmi {
     margin: 0 12px;
   }
 }
+
+/* ---------- 关于我们：现有矿业资产 ---------- */
+.pd-block > .assets {
+  grid-column: 1 / -1;
+  margin: 26px 16px 0;
+  border: 1px solid rgba(212, 171, 107, 0.26);
+  background: rgba(10, 12, 16, 0.72);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  transition: opacity 0.9s var(--ease), transform 0.9s var(--ease);
+}
+.assets-head {
+  padding: clamp(26px, 4vw, 56px) clamp(20px, 4vw, 56px) clamp(20px, 3vw, 36px);
+}
+.assets-head h2 {
+  margin: 0 0 16px;
+  max-width: 24em;
+  font-size: clamp(26px, 3.2vw, 46px);
+  line-height: 1.22;
+}
+.assets-head p {
+  margin: 0;
+  max-width: 46em;
+  font-size: clamp(15px, 1.25vw, 18px);
+  color: rgba(236, 232, 223, 0.86);
+}
+.assets-stats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  margin: 0;
+  border-top: 1px solid rgba(212, 171, 107, 0.2);
+  border-bottom: 1px solid rgba(212, 171, 107, 0.2);
+}
+.assets-stats > div {
+  padding: 26px clamp(16px, 2.4vw, 32px);
+  border-left: 1px solid rgba(212, 171, 107, 0.2);
+}
+.assets-stats > div:first-child {
+  border-left: 0;
+  padding-left: clamp(20px, 4vw, 56px);
+}
+.assets-stats dd {
+  margin: 0;
+  font-family: var(--mono);
+  font-size: clamp(30px, 4vw, 58px);
+  line-height: 1;
+  color: var(--gold);
+  font-variant-numeric: tabular-nums;
+}
+.assets-stats dt {
+  margin-top: 12px;
+  font-size: 13px;
+  line-height: 1.5;
+  color: rgba(236, 232, 223, 0.78);
+}
+.assets-table {
+  padding: clamp(18px, 3vw, 36px) clamp(20px, 4vw, 56px);
+  overflow-x: auto;
+}
+.assets-table table {
+  width: 100%;
+  min-width: 560px;
+  border-collapse: collapse;
+  font-size: clamp(14px, 1.1vw, 16px);
+}
+.assets-table th {
+  padding: 0 14px 12px 0;
+  text-align: left;
+  font-family: var(--mono);
+  font-size: 11px;
+  font-weight: 400;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--gold);
+  border-bottom: 1px solid rgba(212, 171, 107, 0.3);
+  white-space: nowrap;
+}
+.assets-table td {
+  padding: 13px 14px 13px 0;
+  border-bottom: 1px solid rgba(236, 232, 223, 0.1);
+  color: var(--ink);
+}
+.assets-table th:nth-child(3),
+.assets-table th:nth-child(4),
+.assets-table td:nth-child(3),
+.assets-table td:nth-child(4) {
+  text-align: right;
+  padding-right: clamp(20px, 4vw, 56px);
+  font-variant-numeric: tabular-nums;
+}
+.assets-table tfoot td {
+  border-bottom: 0;
+  border-top: 1px solid rgba(212, 171, 107, 0.3);
+  color: var(--gold);
+}
+.assets-note {
+  padding: clamp(20px, 3vw, 36px) clamp(20px, 4vw, 56px) clamp(26px, 4vw, 48px);
+  border-top: 1px solid rgba(212, 171, 107, 0.2);
+}
+.assets-note h3 {
+  margin: 0 0 10px;
+  font-size: clamp(16px, 1.4vw, 20px);
+}
+.assets-note p {
+  margin: 0;
+  max-width: 52em;
+  color: rgba(236, 232, 223, 0.82);
+}
+@media (max-width: 760px) {
+  .pd-block > .assets {
+    margin: 20px 0 0;
+  }
+  .assets-stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .assets-stats > div {
+    padding: 20px 16px;
+  }
+  .assets-stats > div:first-child {
+    padding-left: 16px;
+  }
+  .assets-stats > div:nth-child(odd) {
+    border-left: 0;
+  }
+  .assets-stats > div:nth-child(n + 3) {
+    border-top: 1px solid rgba(212, 171, 107, 0.2);
+  }
+}
+
+/* 团队成员不止一位时：每一位都排在右侧内容栏，彼此之间留出间隔 */
+.pd-block > .member {
+  grid-column: -2 / -1;
+  margin: 0 24px;
+}
+.pd-block > .member + .member {
+  margin-top: clamp(48px, 8vh, 96px);
+}
+@media (max-width: 900px) {
+  .pd-block > .member {
+    margin: 0 12px;
+  }
+}
+
+/* ---------- 关于我们：联营开发职责与全流程、合作邀请 ---------- */
+.joint-body {
+  display: grid;
+  grid-template-columns: minmax(0, 6fr) minmax(0, 5fr);
+  gap: clamp(28px, 5vw, 72px);
+  padding: clamp(24px, 3.5vw, 48px) clamp(20px, 4vw, 56px) clamp(28px, 4vw, 56px);
+  border-top: 1px solid rgba(212, 171, 107, 0.2);
+}
+.joint-body h3 {
+  margin: 0 0 18px;
+  font-family: var(--mono);
+  font-size: 11px;
+  font-weight: 400;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--gold);
+}
+.joint-roles {
+  margin: 0;
+}
+.joint-roles > div {
+  padding: 16px 0;
+  border-top: 1px solid rgba(236, 232, 223, 0.1);
+}
+.joint-roles > div:first-child {
+  border-top: 0;
+  padding-top: 0;
+}
+.joint-roles dt {
+  font-size: clamp(16px, 1.3vw, 19px);
+  font-weight: 600;
+  color: var(--ink);
+}
+.joint-roles dd {
+  margin: 8px 0 0;
+  font-size: 14px;
+  line-height: 1.75;
+  color: rgba(236, 232, 223, 0.78);
+}
+.joint-steps {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.joint-steps li {
+  display: flex;
+  gap: 16px;
+  align-items: baseline;
+  padding: 11px 0;
+  border-top: 1px solid rgba(236, 232, 223, 0.1);
+  font-size: clamp(14px, 1.1vw, 16px);
+  color: var(--ink);
+}
+.joint-steps li:first-child {
+  border-top: 0;
+  padding-top: 0;
+}
+.joint-steps small {
+  flex: none;
+  font-family: var(--mono);
+  font-size: 11px;
+  color: var(--red);
+}
+.pd-block > .invite {
+  margin: 0 24px;
+  padding: clamp(28px, 4vw, 52px) clamp(22px, 4vw, 52px);
+  border: 1px solid rgba(212, 171, 107, 0.34);
+  background: rgba(10, 12, 15, 0.74);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  transition: opacity 0.9s var(--ease), transform 0.9s var(--ease);
+}
+.invite p {
+  margin: 0;
+  max-width: 40em;
+  font-size: clamp(17px, 1.7vw, 24px);
+  line-height: 1.7;
+  color: var(--ink);
+}
+.invite p + p {
+  margin-top: 18px;
+  font-size: clamp(15px, 1.2vw, 17px);
+  color: rgba(236, 232, 223, 0.8);
+}
+@media (max-width: 1000px) {
+  .joint-body {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+@media (max-width: 860px) {
+  .pd-block > .invite {
+    margin: 0 12px;
+  }
+}

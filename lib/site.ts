@@ -149,3 +149,37 @@ const newsData = (siteData as unknown as { news: Record<string, News> }).news;
 export const extraLang = (l: Lang) => (l in teamData ? l : 'en');
 export const team = (l: Lang) => teamData[extraLang(l)];
 export const news = (l: Lang) => newsData[extraLang(l)];
+
+/** 现有矿业资产：统计数字、按矿种的明细表和一条在评估项目的说明 */
+export type Assets = {
+  label: string;
+  title: string;
+  lead: string;
+  stats: string[][];
+  head: string[];
+  rows: string[][];
+  total: string[];
+  noteTitle: string;
+  note: string;
+};
+const assetsData = (siteData as unknown as { assets: Record<string, Assets> }).assets;
+export const assets = (l: Lang) => assetsData[extraLang(l)];
+
+/** 核心竞争力、联营开发职责与全流程服务、合作伙伴价值、合作邀请 */
+export type Plan = {
+  strengthsLabel: string;
+  strengths: string[][];
+  jointLabel: string;
+  jointTitle: string;
+  jointLead: string;
+  rolesTitle: string;
+  roles: string[][];
+  stepsTitle: string;
+  steps: string[];
+  valueLabel: string;
+  value: string[][];
+  inviteTitle: string;
+  invite: string[];
+};
+const planData = (siteData as unknown as { plan: Record<string, Plan> }).plan;
+export const plan = (l: Lang) => planData[extraLang(l)];

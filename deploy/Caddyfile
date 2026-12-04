@@ -6,7 +6,11 @@
 	encode zstd gzip
 
 	# 首页默认进中文版
-	redir / /zh-cn 302
+	redir / /zh-cn permanent
+
+	# 网址末尾多带一个斜杠（/zh-cn/）时跳到不带斜杠的正式地址，避免打不开
+	@slash path_regexp sl ^(/.+)/$
+	redir @slash {re.sl.1} permanent
 
 	# 项目改过网址，旧地址跳到新地址
 	@oldproject path_regexp oldp ^/([a-z-]+)/projects/kyrgyzstan-ashutor-gold$

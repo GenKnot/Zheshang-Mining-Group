@@ -4,11 +4,11 @@
       "brand": "浙商矿业",
       "brandSub": "ZS MINING INVESTMENT",
       "legalName": "浙商矿业集团有限公司",
-      "metaTitle": "浙商矿业 ZSMI | 全球矿业项目信息、峰会对接与矿权交易平台",
-      "metaDesc": "浙商矿业（ZSMI）专注国际矿业投资与资源整合，发布全球矿权与矿业项目信息，组织矿业峰会与产业对接，提供联合开发与矿权交易服务。",
+      "metaTitle": "浙商矿业 ZSMI | 全球矿业投资与开发 · 矿业项目、峰会与矿权交易",
+      "metaDesc": "浙商矿业（浙商矿投，ZSMI / ZSKT）专注国际矿业投资与开发，发布全球矿权与矿业项目信息，组织矿业峰会与产业对接，提供联合开发与矿权交易服务。",
       "nav": {
         "about": "关于我们",
-        "business": "平台业务",
+        "business": "业务板块",
         "projects": "项目库",
         "summit": "峰会活动",
         "contact": "联系我们"
@@ -18,11 +18,11 @@
       "brand": "浙商礦業",
       "brandSub": "ZS MINING INVESTMENT",
       "legalName": "浙商礦業集團有限公司",
-      "metaTitle": "浙商礦業 ZSMI | 全球礦業項目資訊、峰會對接與礦權交易平台",
-      "metaDesc": "浙商礦業（ZSMI）專注國際礦業投資與資源整合，發佈全球礦權與礦業項目資訊，組織礦業峰會與產業對接，提供聯合開發與礦權交易服務。",
+      "metaTitle": "浙商礦業 ZSMI | 全球礦業投資與開發 · 礦業項目、峰會與礦權交易",
+      "metaDesc": "浙商礦業（浙商礦投，ZSMI / ZSKT）專注國際礦業投資與開發，發佈全球礦權與礦業項目資訊，組織礦業峰會與產業對接，提供聯合開發與礦權交易服務。",
       "nav": {
         "about": "關於我們",
-        "business": "平台業務",
+        "business": "業務板塊",
         "projects": "項目庫",
         "summit": "峰會活動",
         "contact": "聯絡我們"
@@ -33,10 +33,10 @@
       "brandSub": "ZSMI",
       "legalName": "Zheshang Mining Investment Group Co., Ltd.",
       "metaTitle": "ZS Mining Investment (ZSMI) | Mining Projects, Summits and Mineral Rights",
-      "metaDesc": "ZS Mining Investment (ZSMI) lists mining projects worldwide, plans mining summits for buyers and sellers of mineral assets, and helps arrange joint development and mining rights transactions.",
+      "metaDesc": "ZS Mining Investment (ZSMI, ZSKT Group; Zheshang Mining) lists mining projects worldwide, plans mining summits for buyers and sellers of mineral assets, and helps arrange joint development and mining rights transactions.",
       "nav": {
         "about": "About",
-        "business": "Platform",
+        "business": "Business",
         "projects": "Projects",
         "summit": "Summits",
         "contact": "Contact"
@@ -47,7 +47,7 @@
       "brandSub": "ZSMI",
       "legalName": "Zheshang Mining Investment Group Co., Ltd.",
       "metaTitle": "ZS Mining Investment (ZSMI) | 鉱業プロジェクト情報・サミット・鉱業権取引",
-      "metaDesc": "ZS Mining Investment（ZSMI）は国際的な鉱業投資と資源統合に特化し、世界の鉱業プロジェクト情報の発信、サミットによるマッチング、共同開発と鉱業権取引の支援を行います。",
+      "metaDesc": "ZS Mining Investment（ZSMI）は国際的な鉱業投資と資源開発に特化し、世界の鉱業プロジェクト情報の発信、サミットによるマッチング、共同開発と鉱業権取引の支援を行います。",
       "nav": {
         "about": "会社情報",
         "business": "事業",
@@ -61,10 +61,10 @@
       "brandSub": "ZSMI",
       "legalName": "Zheshang Mining Investment Group Co., Ltd.",
       "metaTitle": "ZS Mining Investment (ZSMI) | 광업 프로젝트 정보·서밋·광업권 거래",
-      "metaDesc": "ZS Mining Investment(ZSMI)는 국제 광업 투자와 자원 통합에 집중하며, 전 세계 광업 프로젝트 정보 제공, 서밋을 통한 매칭, 공동 개발 및 광업권 거래를 지원합니다.",
+      "metaDesc": "ZS Mining Investment(ZSMI)는 국제 광업 투자와 자원 개발에 집중하며, 전 세계 광업 프로젝트 정보 제공, 서밋을 통한 매칭, 공동 개발 및 광업권 거래를 지원합니다.",
       "nav": {
         "about": "회사 소개",
-        "business": "플랫폼",
+        "business": "사업 분야",
         "projects": "프로젝트",
         "summit": "서밋",
         "contact": "문의하기"
@@ -78,7 +78,7 @@
       "metaDesc": "ZS Mining Investment (ZSMI) publie des projets miniers internationaux, prépare des sommets miniers destinés aux acheteurs et vendeurs d’actifs et accompagne les projets conjoints et les transactions sur titres miniers.",
       "nav": {
         "about": "À propos",
-        "business": "Plateforme",
+        "business": "Activités",
         "projects": "Projets",
         "summit": "Sommets",
         "contact": "Contact"
@@ -89,10 +89,10 @@
       "brandSub": "ZSMI",
       "legalName": "Zheshang Mining Investment Group Co., Ltd.",
       "metaTitle": "ZS Mining Investment (ZSMI) | Proyectos mineros, cumbres y derechos mineros",
-      "metaDesc": "ZS Mining Investment (ZSMI) se dedica a la inversión minera internacional y la integración de recursos: publicación de proyectos mineros, cumbres de conexión, desarrollo conjunto y transacciones de derechos mineros.",
+      "metaDesc": "ZS Mining Investment (ZSMI) se dedica a la inversión minera internacional y el desarrollo de recursos: publicación de proyectos mineros, cumbres de conexión, desarrollo conjunto y transacciones de derechos mineros.",
       "nav": {
         "about": "Nosotros",
-        "business": "Plataforma",
+        "business": "Actividades",
         "projects": "Proyectos",
         "summit": "Cumbres",
         "contact": "Contacto"
@@ -106,16 +106,16 @@
         "连接全球矿产资源",
         "与投资机遇"
       ],
-      "heroSub": "浙商矿业专注国际矿业投资与资源整合，为矿权持有人、产业企业和投资机构搭建项目信息、峰会对接与矿权交易的专业平台。",
+      "heroSub": "浙商矿业专注国际矿业投资与开发，携手矿权持有人、产业企业和投资机构，推进全球矿业项目投资、联合开发与矿权交易。",
       "cta1": "查看项目库",
       "cta2": "联系我们",
-      "aboutTitle": "连接资源、资本与产业的矿业投资平台",
-      "aboutBody": "浙商矿业是一家专注于国际矿业投资与资源整合的投资企业，致力于发掘、评估和推进具有发展潜力的优质矿业项目。公司以投资管理、资源整合及项目合作为核心，采取轻资产优先的发展策略，而非以直接矿山开采运营为主营业务。",
+      "aboutTitle": "面向全球的矿业投资与开发企业",
+      "aboutBody": "浙商矿业（亦称浙商矿投，ZSMI / ZSKT）是一家专注于国际矿业投资与开发的投资企业，国际总部设于中国香港，中国总部设于浙江杭州。公司已在非洲莫桑比克形成涵盖重砂矿、黄金、坦桑石、铍及钽铌矿的矿业投资布局，涉及 15 个控股及参股项目，项目覆盖面积约 2,300 平方公里。",
       "aboutMore": "了解公司",
-      "bizLabel": "平台三大板块",
+      "bizLabel": "三大业务板块",
       "biz": [
         {
-          "t": "矿业项目信息平台",
+          "t": "全球矿业项目信息",
           "d": "汇集并发布全球矿权与矿业项目信息，按区域和矿种分类，展示位置、资源、权属与合作条件。"
         },
         {
@@ -166,16 +166,16 @@
         "連接全球礦產資源",
         "與投資機遇"
       ],
-      "heroSub": "浙商礦業專注國際礦業投資與資源整合，為礦權持有人、產業企業和投資機構搭建項目資訊、峰會對接與礦權交易的專業平台。",
+      "heroSub": "浙商礦業專注國際礦業投資與開發，攜手礦權持有人、產業企業和投資機構，推進全球礦業項目投資、聯合開發與礦權交易。",
       "cta1": "查看項目庫",
       "cta2": "聯絡我們",
-      "aboutTitle": "連接資源、資本與產業的礦業投資平台",
-      "aboutBody": "浙商礦業是一家專注於國際礦業投資與資源整合的投資企業，致力於發掘、評估和推進具有發展潛力的優質礦業項目。公司以投資管理、資源整合及項目合作為核心，採取輕資產優先的發展策略，而非以直接礦山開採運營為主營業務。",
+      "aboutTitle": "面向全球的礦業投資與開發企業",
+      "aboutBody": "浙商礦業（亦稱浙商礦投，ZSMI / ZSKT）是一家專注於國際礦業投資與開發的投資企業，國際總部設於中國香港，中國總部設於浙江杭州。公司已在非洲莫桑比克形成涵蓋重砂礦、黃金、坦桑石、鈹及鉭鈮礦的礦業投資佈局，涉及 15 個控股及參股項目，項目覆蓋面積約 2,300 平方公里。",
       "aboutMore": "瞭解公司",
-      "bizLabel": "平台三大板塊",
+      "bizLabel": "三大業務板塊",
       "biz": [
         {
-          "t": "礦業項目資訊平台",
+          "t": "全球礦業項目資訊",
           "d": "匯集並發佈全球礦權與礦業項目資訊，按區域和礦種分類，展示位置、資源、權屬與合作條件。"
         },
         {
@@ -226,13 +226,13 @@
         "Connecting Mineral Resources",
         "with Investment Opportunities"
       ],
-      "heroSub": "ZS Mining Investment is active in international mining investment, bringing resources, capital and industry together. Our platform serves licence holders, industrial companies and investors through project listings, planned summits and mining rights transactions.",
+      "heroSub": "ZS Mining Investment is active in international mining investment, bringing resources, capital and industry together. We work with licence holders, industrial companies and investors on project investment, joint development and mining rights transactions.",
       "cta1": "View projects",
       "cta2": "Contact us",
-      "aboutTitle": "A mining investment platform that links resources, capital and industry",
-      "aboutBody": "ZS Mining Investment is an investment company active in international mining. We identify projects, assess them and help move them forward. We manage investments, match projects with partners and structure deals; direct mine operation is not our main business.",
+      "aboutTitle": "An international mining investment and development company",
+      "aboutBody": "ZS Mining Investment (ZSMI, ZSKT Group) is an investment company active in international mining, with its international headquarters in Hong Kong and its China headquarters in Hangzhou. In Mozambique, we hold controlling and minority interests in 15 mining projects covering heavy mineral sands, gold, tanzanite, beryllium and tantalum-niobium, over a total area of about 2,300 km².",
       "aboutMore": "About the company",
-      "bizLabel": "What the platform does",
+      "bizLabel": "What we do",
       "biz": [
         {
           "t": "Mining project listings",
@@ -286,13 +286,13 @@
         "世界の鉱物資源と",
         "投資機会をつなぐ"
       ],
-      "heroSub": "ZS Mining Investment は国際的な鉱業投資と資源統合に特化し、鉱業権者・事業会社・投資家のために、プロジェクト情報、サミット、鉱業権取引の専門プラットフォームを提供します。",
+      "heroSub": "ZS Mining Investment は国際的な鉱業投資と資源開発に特化し、鉱業権者・事業会社・投資家とともに、鉱業プロジェクトへの投資、共同開発、鉱業権取引を推進します。",
       "cta1": "プロジェクトを見る",
       "cta2": "お問い合わせ",
-      "aboutTitle": "資源・資本・産業をつなぐ鉱業投資プラットフォーム",
-      "aboutBody": "ZS Mining Investment は、国際的な鉱業投資と資源統合に特化した投資会社です。成長性のある優良な鉱業プロジェクトを発掘・評価・推進します。投資管理、資源統合、プロジェクト協業を中核とし、鉱山の直接操業ではなくアセットライトの方針をとっています。",
+      "aboutTitle": "世界を舞台とする鉱業投資・開発企業",
+      "aboutBody": "ZS Mining Investment は、国際的な鉱業投資と資源開発に特化した投資会社です。成長性のある優良な鉱業プロジェクトを発掘・評価・推進します。投資管理、プロジェクト開発、戦略的協業を中核としています。",
       "aboutMore": "会社情報を見る",
-      "bizLabel": "プラットフォームの三本柱",
+      "bizLabel": "事業の三本柱",
       "biz": [
         {
           "t": "鉱業プロジェクト情報",
@@ -346,13 +346,13 @@
         "글로벌 광물 자원과",
         "투자 기회를 잇다"
       ],
-      "heroSub": "ZS Mining Investment는 국제 광업 투자와 자원 통합에 집중하며, 광업권자·산업 기업·투자 기관을 위한 프로젝트 정보, 서밋, 광업권 거래 전문 플랫폼을 제공합니다.",
+      "heroSub": "ZS Mining Investment는 국제 광업 투자와 자원 개발에 집중하며, 광업권자·산업 기업·투자 기관과 함께 광업 프로젝트 투자, 공동 개발, 광업권 거래를 추진합니다.",
       "cta1": "프로젝트 보기",
       "cta2": "문의하기",
-      "aboutTitle": "자원·자본·산업을 연결하는 광업 투자 플랫폼",
-      "aboutBody": "ZS Mining Investment는 국제 광업 투자와 자원 통합에 집중하는 투자 기업입니다. 성장 잠재력이 있는 우량 광업 프로젝트를 발굴·평가·추진합니다. 투자 관리, 자원 통합, 프로젝트 협력을 핵심으로 하며, 직접 광산 운영이 아닌 경자산 전략을 취합니다.",
+      "aboutTitle": "세계를 무대로 하는 광업 투자·개발 기업",
+      "aboutBody": "ZS Mining Investment는 국제 광업 투자와 자원 개발에 집중하는 투자 기업입니다. 성장 잠재력이 있는 우량 광업 프로젝트를 발굴·평가·추진합니다. 투자 관리, 프로젝트 개발, 전략적 협력을 핵심으로 합니다.",
       "aboutMore": "회사 소개 보기",
-      "bizLabel": "플랫폼 3대 부문",
+      "bizLabel": "3대 사업 부문",
       "biz": [
         {
           "t": "광업 프로젝트 정보",
@@ -406,13 +406,13 @@
         "Relier les ressources minérales",
         "aux possibilités d’investissement"
       ],
-      "heroSub": "ZS Mining Investment est active dans l’investissement minier international et rapproche ressources, capitaux et industrie. Sa plateforme réunit des fiches de projets, des sommets en préparation et des services liés aux transactions sur titres miniers.",
+      "heroSub": "ZS Mining Investment est active dans l’investissement minier international et rapproche ressources, capitaux et industrie. Elle travaille avec les titulaires de titres, les industriels et les investisseurs sur l’investissement dans les projets, le développement conjoint et les transactions sur titres miniers.",
       "cta1": "Voir les projets",
       "cta2": "Nous contacter",
-      "aboutTitle": "Une plateforme d’investissement minier qui relie ressources, capitaux et industrie",
-      "aboutBody": "ZS Mining Investment est une société d’investissement active dans le secteur minier international. Nous repérons des projets, les évaluons et contribuons à leur avancement. Nous gérons des investissements, réunissons projets et partenaires et structurons les opérations ; l’exploitation directe de mines n’est pas notre activité principale.",
+      "aboutTitle": "Une société internationale d’investissement et de développement miniers",
+      "aboutBody": "ZS Mining Investment est une société d’investissement active dans le secteur minier international. Nous repérons des projets, les évaluons et contribuons à leur avancement. Nous gérons des investissements, développons des projets avec nos partenaires et structurons les opérations.",
       "aboutMore": "Découvrir la société",
-      "bizLabel": "Ce que fait la plateforme",
+      "bizLabel": "Nos activités",
       "biz": [
         {
           "t": "Fiches de projets miniers",
@@ -466,13 +466,13 @@
         "Conectamos recursos minerales",
         "con la inversión"
       ],
-      "heroSub": "ZS Mining Investment se dedica a la inversión minera internacional y la integración de recursos, y ofrece a titulares de derechos, empresas industriales e inversores una plataforma de información de proyectos, cumbres y transacciones de derechos mineros.",
+      "heroSub": "ZS Mining Investment se dedica a la inversión minera internacional y el desarrollo de recursos, y trabaja con titulares de derechos, empresas industriales e inversores en la inversión en proyectos, el desarrollo conjunto y las transacciones de derechos mineros.",
       "cta1": "Ver proyectos",
       "cta2": "Contáctenos",
-      "aboutTitle": "Una plataforma de inversión minera que une recursos, capital e industria",
-      "aboutBody": "ZS Mining Investment es una empresa de inversión centrada en la inversión minera internacional y la integración de recursos. Identificamos, evaluamos e impulsamos proyectos mineros de calidad. Nuestra actividad principal es la gestión de inversiones, la integración de recursos y la cooperación en proyectos, con un enfoque ligero en activos en lugar de la operación minera directa.",
+      "aboutTitle": "Una empresa internacional de inversión y desarrollo minero",
+      "aboutBody": "ZS Mining Investment es una empresa de inversión centrada en la inversión minera internacional y el desarrollo de recursos. Identificamos, evaluamos e impulsamos proyectos mineros de calidad. Nuestra actividad principal es la gestión de inversiones, el desarrollo de proyectos y la cooperación estratégica.",
       "aboutMore": "Conozca la empresa",
-      "bizLabel": "Tres pilares de la plataforma",
+      "bizLabel": "Tres líneas de actividad",
       "biz": [
         {
           "t": "Información de proyectos mineros",
@@ -983,34 +983,35 @@
   "about": {
     "zh-cn": {
       "title": "关于我们",
-      "lead": "浙商矿业是一家专注于国际矿业投资与资源整合的投资企业，致力于成为连接全球优质矿产资源与中国投资资本、产业技术及战略合作伙伴的可信赖桥梁。",
+      "lead": "浙商矿业集团有限公司，简称浙商矿业，亦称浙商矿投，英文名 ZS Mining Investment，缩写 ZSMI、ZSKT，是一家以全球优质矿权及矿业资产投资为基础、以矿业项目深度联营开发为核心业务的国际化矿业投资企业，国际总部设于中国香港，中国总部设于浙江杭州。",
       "sections": [
         {
           "h": "我们是谁",
           "p": [
-            "浙商矿业致力于发掘、评估和推进具有较高发展潜力的优质矿业项目。公司通过整合矿权资源、投资资本、产业合作伙伴及专业技术力量，推动战略投资、联合开发与长期价值创造。",
-            "公司以投资管理、资源整合及项目合作为核心业务定位，采取轻资产优先的发展策略，而非以直接矿山开采运营为主营业务。"
+            "公司定位于全球矿业资产战略投资商、产业资本组织者及矿业项目深度开发参与者，以实际矿业权益为基础，通过资本、技术、产业需求和专业开发能力的结合，深度参与矿业资产价值创造过程。",
+            "公司已在非洲莫桑比克形成涵盖重砂矿、黄金、坦桑石、铍及钽铌矿的矿业投资布局，涉及 15 个控股及参股项目，并正在推进南非在产铬矿项目的投资评估。",
+            "资产层：通过自主投资、控股、参股及合作开发，获取具有长期商业价值的矿业资产权益。资本层：根据矿业资产的发展阶段与资金需求，引入具有战略协同价值的投资机构、产业资本及下游需求企业。产业层：与具备专业资质和国际项目执行经验的大型矿业工程企业合作，推动矿山建设、采选生产及矿产品交付。"
           ]
         },
         {
-          "h": "三大核心业务",
+          "h": "三大战略业务板块",
           "p": [
-            "矿业联合开发：促进矿权持有人、下游产业企业、投资合作伙伴及专业矿业团队之间的合作，帮助矿权持有人获得开发所需的资源支持，协助下游企业建立稳定的矿产品供应渠道。",
-            "矿产资源交易经纪：依托国际商务网络，连接矿产资源持有人、潜在买家、投资机构及战略合作伙伴，识别合适的交易对象，支持商务谈判并促进合作协议达成。",
-            "优质矿业项目战略投资：根据项目的资源条件、开发阶段及合作需求，探索战略股权投资、合资合作、联合投资等方式，逐步构建多元化的矿业资产权益组合。"
+            "全球一手矿权获取与矿业资产布局：直接对接全球矿权持有人、矿业企业及项目开发商，获取具有资源价值、开发潜力和资本增值空间的优质矿业权益，建立多地区、多矿种、多发展阶段的矿业资产组合。",
+            "矿业产业与资本战略合作平台：联合浙江财经大学浙商资本市场研究院，通过矿业项目发布会、专业论坛和闭门战略研讨会，建立面向矿业企业、产业投资者及下游需求企业的专业化合作体系。",
+            "矿业深度联营开发与全流程服务：联合矿权持有人、投资机构、下游产业企业及大型矿业工程企业，通过共同投资、联合开发、专业建设、矿山开采、生产管理及矿产品交付，把矿业资源转化为实际生产能力和商业价值。"
           ]
         },
         {
           "h": "投资理念与项目评估",
           "p": [
             "公司的投资理念建立在五项基本原则之上：合法合规、资源可靠、技术可行、商业可行、风险可控。矿产资源潜力并不必然意味着投资成功，每一个项目都需要结合地质条件、技术可行性、经济价值、法律政策及市场环境进行综合评估。",
-            "项目评估涵盖四个领域：地质与技术评估、法律与合规审查、财务与商业评估、运营与环境评估。公司依托内部专业团队，并根据项目需要引入独立第三方专业机构。"
+            "公司建立六阶段投资评估与决策机制：项目初步筛选、预尽职调查、技术评估、法律与合规审查、投资与商业评估、投资决策与执行。未经必要的专业评估及内部审批，不作出重大投资承诺。"
           ]
         },
         {
           "h": "全球布局与矿种",
           "p": [
-            "公司重点关注中亚、非洲、北美和中东等矿产资源丰富的区域，同时保持开放的全球视野，根据项目质量、法律政策环境及商业可行性拓展其他市场。",
+            "公司以现有莫桑比克矿业资产为基础，重点布局非洲、澳大利亚与加拿大、南美洲、中亚和中东等资源区域，并根据项目质量、法律政策环境及商业可行性拓展其他市场。",
             "公司坚持多矿种的投资策略，关注领域包括贵金属（金、银、铂族金属）、有色金属（铜、铝土矿、锌、铅）、能源转型与战略性矿产（锂、镍、钴、稀土、石墨），以及黑色金属与工业矿产（铁、铬、锰、磷）。"
           ]
         },
@@ -1022,9 +1023,10 @@
           ]
         },
         {
-          "h": "未来展望",
+          "h": "长期发展愿景",
           "p": [
-            "在发展初期，公司优先采取轻资产运营模式，重点开展项目发掘、专业评估、资源整合及联合开发。随着业务发展，将通过战略股权投资、合资合作等方式逐步扩大对优质矿业资产的参与，长期目标是发展成为具有国际竞争力的矿业投资集团。"
+            "公司致力于成为具有全球资源获取能力、矿业资产投资能力、产业资本组织能力及专业开发执行能力的国际矿业投资集团。",
+            "以优质矿业资产为发展基础，通过专业技术提升资源价值，通过产业资本扩大开发能力，通过全流程联营开发建立持续经营收益，实现矿业资产的长期价值增长。"
           ]
         }
       ],
@@ -1048,45 +1050,46 @@
         ]
       ],
       "ceoLabel": "管理团队",
-      "ceoName": "周蘭 Michelle Zhou",
-      "ceoTitle": "浙商矿业集团有限公司 CEO ｜ 信寰资本合伙人 ｜ 浙江财经大学浙商资本市场研究院副研究员",
+      "ceoName": "周蘭（周兰）Michelle Zhou",
+      "ceoTitle": "浙商矿业集团有限公司首席执行官（CEO）｜ 浙江财经大学浙商资本市场研究院副研究员 ｜ 信寰资本合伙人",
       "ceoBio": [
-        "长期深耕全球矿业投资与跨境资源整合领域，具备产业资本、学术研究、跨境商务复合背景，专注搭建全球矿产资源与中国产业资本、技术方之间的价值桥梁。",
-        "她以穿越矿业周期的长期主义视角，主导面向中亚、非洲、北美、中东、南美等全球重点矿业区域的项目布局，重点覆盖铝土矿、锂、铜、黄金、稀土、黑色金属等战略矿产资源，聚焦矿业联合开发、矿权交易经纪、优质矿业项目战略股权投资三大业务方向。",
-        "在项目实操中，她坚持合规优先、价值导向的投资准则，统筹地质技术尽调、法律合规审查、商业模型测算、跨境多方协调全链条工作，推动矿权方、产业端、资本方、技术团队多方共赢落地。",
-        "依托浙商资本市场研究院的学术研究平台，她持续跟踪全球大宗商品周期、各国矿业政策与产业变革趋势，搭建矿业高管闭门交流、项目路演、产业资源对接的专业平台。"
+        "深耕全球矿业资本与跨境资源赛道，兼具产业资本运作、矿业战略研判、国际产业合作复合背景，擅长以资本视角锚定全球资源周期机会。",
+        "她持续研判非洲、中亚、北美、中东、南美等核心资源区域的产业周期、政策变革与供需格局，重点布局铝土矿、铜、锂、黄金、稀土等关键战略矿产。围绕矿权并购、矿业项目联合开发、产业股权投资、资源供应链重构搭建资本闭环，打通海外优质矿产资源、国内产业资本、技术端与下游市场的价值链路。",
+        "在矿业项目全周期投资落地中，她坚持周期研判先行、合规风控打底，统筹地质尽调、跨境法律架构、商业模型测算、国别风险评估，精准识别资源项目的价值拐点，平衡资本回报、产业落地与跨境合作风险，推动矿权持有方、产业实体、投资机构、技术团队高效协同落地。",
+        "她融合产业实操与学术研究，持续跟踪全球大宗商品周期、各国矿业政策调整、国际资源供应链重塑趋势，以产业与资本双轮视角推动跨境矿业资源合作，挖掘兼具长期现金流价值、战略资源属性与可持续发展潜力的优质矿业投资标的。"
       ]
     },
     "zh-hk": {
       "title": "關於我們",
-      "lead": "浙商礦業是一家專注於國際礦業投資與資源整合的投資企業，致力於成為連接全球優質礦產資源與中國投資資本、產業技術及戰略合作夥伴的可信賴橋梁。",
+      "lead": "浙商礦業集團有限公司，簡稱浙商礦業，亦稱浙商礦投，英文名 ZS Mining Investment，縮寫 ZSMI、ZSKT，是一家以全球優質礦權及礦業資產投資為基礎、以礦業項目深度聯營開發為核心業務的國際化礦業投資企業，國際總部設於中國香港，中國總部設於浙江杭州。",
       "sections": [
         {
           "h": "我們是誰",
           "p": [
-            "浙商礦業致力於發掘、評估和推進具有較高發展潛力的優質礦業項目。公司通過整合礦權資源、投資資本、產業合作夥伴及專業技術力量，推動戰略投資、聯合開發與長期價值創造。",
-            "公司以投資管理、資源整合及項目合作為核心業務定位，採取輕資產優先的發展策略，而非以直接礦山開採運營為主營業務。"
+            "公司定位於全球礦業資產戰略投資商、產業資本組織者及礦業項目深度開發參與者，以實際礦業權益為基礎，通過資本、技術、產業需求和專業開發能力的結合，深度參與礦業資產價值創造過程。",
+            "公司已在非洲莫桑比克形成涵蓋重砂礦、黃金、坦桑石、鈹及鉭鈮礦的礦業投資佈局，涉及 15 個控股及參股項目，並正在推進南非在產鉻礦項目的投資評估。",
+            "資產層：通過自主投資、控股、參股及合作開發，獲取具有長期商業價值的礦業資產權益。資本層：根據礦業資產的發展階段與資金需求，引入具有戰略協同價值的投資機構、產業資本及下游需求企業。產業層：與具備專業資質和國際項目執行經驗的大型礦業工程企業合作，推動礦山建設、採選生產及礦產品交付。"
           ]
         },
         {
-          "h": "三大核心業務",
+          "h": "三大戰略業務板塊",
           "p": [
-            "礦業聯合開發：促進礦權持有人、下游產業企業、投資合作夥伴及專業礦業團隊之間的合作，幫助礦權持有人獲得開發所需的資源支持，協助下游企業建立穩定的礦產品供應渠道。",
-            "礦產資源交易經紀：依託國際商務網絡，連接礦產資源持有人、潛在買家、投資機構及戰略合作夥伴，識別合適的交易對象，支持商務談判並促進合作協議達成。",
-            "優質礦業項目戰略投資：根據項目的資源條件、開發階段及合作需求，探索戰略股權投資、合資合作、聯合投資等方式，逐步構建多元化的礦業資產權益組合。"
+            "全球一手礦權獲取與礦業資產佈局：直接對接全球礦權持有人、礦業企業及項目開發商，獲取具有資源價值、開發潛力和資本增值空間的優質礦業權益，建立多地區、多礦種、多發展階段的礦業資產組合。",
+            "礦業產業與資本戰略合作平台：聯合浙江財經大學浙商資本市場研究院，通過礦業項目發佈會、專業論壇和閉門戰略研討會，建立面向礦業企業、產業投資者及下游需求企業的專業化合作體系。",
+            "礦業深度聯營開發與全流程服務：聯合礦權持有人、投資機構、下游產業企業及大型礦業工程企業，通過共同投資、聯合開發、專業建設、礦山開採、生產管理及礦產品交付，把礦業資源轉化為實際生產能力和商業價值。"
           ]
         },
         {
           "h": "投資理念與項目評估",
           "p": [
             "公司的投資理念建立在五項基本原則之上：合法合規、資源可靠、技術可行、商業可行、風險可控。礦產資源潛力並不必然意味著投資成功，每一個項目都需要結合地質條件、技術可行性、經濟價值、法律政策及市場環境進行綜合評估。",
-            "項目評估涵蓋四個領域：地質與技術評估、法律與合規審查、財務與商業評估、運營與環境評估。公司依託內部專業團隊，並根據項目需要引入獨立第三方專業機構。"
+            "公司建立六階段投資評估與決策機制：項目初步篩選、預盡職調查、技術評估、法律與合規審查、投資與商業評估、投資決策與執行。未經必要的專業評估及內部審批，不作出重大投資承諾。"
           ]
         },
         {
           "h": "全球佈局與礦種",
           "p": [
-            "公司重點關注中亞、非洲、北美和中東等礦產資源豐富的區域，同時保持開放的全球視野，根據項目質素、法律政策環境及商業可行性拓展其他市場。",
+            "公司以現有莫桑比克礦業資產為基礎，重點佈局非洲、澳大利亞與加拿大、南美洲、中亞和中東等資源區域，並根據項目質素、法律政策環境及商業可行性拓展其他市場。",
             "公司堅持多礦種的投資策略，關注領域包括貴金屬（金、銀、鉑族金屬）、有色金屬（銅、鋁土礦、鋅、鉛）、能源轉型與戰略性礦產（鋰、鎳、鈷、稀土、石墨），以及黑色金屬與工業礦產（鐵、鉻、錳、磷）。"
           ]
         },
@@ -1098,9 +1101,10 @@
           ]
         },
         {
-          "h": "未來展望",
+          "h": "長期發展願景",
           "p": [
-            "在發展初期，公司優先採取輕資產運營模式，重點開展項目發掘、專業評估、資源整合及聯合開發。隨著業務發展，將通過戰略股權投資、合資合作等方式逐步擴大對優質礦業資產的參與，長期目標是發展成為具有國際競爭力的礦業投資集團。"
+            "公司致力於成為具有全球資源獲取能力、礦業資產投資能力、產業資本組織能力及專業開發執行能力的國際礦業投資集團。",
+            "以優質礦業資產為發展基礎，通過專業技術提升資源價值，通過產業資本擴大開發能力，通過全流程聯營開發建立持續經營收益，實現礦業資產的長期價值增長。"
           ]
         }
       ],
@@ -1125,44 +1129,45 @@
       ],
       "ceoLabel": "管理團隊",
       "ceoName": "周蘭 Michelle Zhou",
-      "ceoTitle": "浙商礦業集團有限公司 CEO ｜ 信寰資本合伙人 ｜ 浙江財經大學浙商資本市場研究院副研究員",
+      "ceoTitle": "浙商礦業集團有限公司首席執行官（CEO）｜ 浙江財經大學浙商資本市場研究院副研究員 ｜ 信寰資本合伙人",
       "ceoBio": [
-        "長期深耕全球礦業投資與跨境資源整合領域，具備產業資本、學術研究、跨境商務復合背景，專注搭建全球礦產資源與中國產業資本、技術方之間的價值橋梁。",
-        "她以穿越礦業週期的長期主義視角，主導面向中亞、非洲、北美、中東、南美等全球重點礦業區域的項目佈局，重點覆蓋鋁土礦、鋰、銅、黃金、稀土、黑色金屬等戰略礦產資源，聚焦礦業聯合開發、礦權交易經紀、優質礦業項目戰略股權投資三大業務方向。",
-        "在項目實操中，她堅持合規優先、價值導向的投資准則，統籌地質技術盡調、法律合規審查、商業模型測算、跨境多方協調全鏈條工作，推動礦權方、產業端、資本方、技術團隊多方共贏落地。",
-        "依託浙商資本市場研究院的學術研究平台，她持續跟蹤全球大宗商品週期、各國礦業政策與產業變革趨勢，搭建礦業高管閉門交流、項目路演、產業資源對接的專業平台。"
+        "深耕全球礦業資本與跨境資源賽道，兼具產業資本運作、礦業戰略研判、國際產業合作復合背景，擅長以資本視角錨定全球資源週期機會。",
+        "她持續研判非洲、中亞、北美、中東、南美等核心資源區域的產業週期、政策變革與供需格局，重點佈局鋁土礦、銅、鋰、黃金、稀土等關鍵戰略礦產。圍繞礦權並購、礦業項目聯合開發、產業股權投資、資源供應鏈重構搭建資本閉環，打通海外優質礦產資源、國內產業資本、技術端與下游市場的價值鏈路。",
+        "在礦業項目全週期投資落地中，她堅持週期研判先行、合規風控打底，統籌地質盡調、跨境法律架構、商業模型測算、國別風險評估，精准識別資源項目的價值拐點，平衡資本回報、產業落地與跨境合作風險，推動礦權持有方、產業實體、投資機構、技術團隊高效協同落地。",
+        "她融合產業實操與學術研究，持續跟蹤全球大宗商品週期、各國礦業政策調整、國際資源供應鏈重塑趨勢，以產業與資本雙輪視角推動跨境礦業資源合作，挖掘兼具長期現金流價值、戰略資源屬性與可持續發展潛力的優質礦業投資標的。"
       ]
     },
     "en": {
       "title": "About us",
-      "lead": "ZS Mining Investment is active in international mining investment. We connect mineral resources worldwide with investment capital, industrial technology and strategic partners from China.",
+      "lead": "ZS Mining Investment (ZSMI, also ZSKT Group or Zheshang Mining) is an international mining investment company. We invest in mineral rights and mining assets worldwide and develop projects jointly with partners. Our international headquarters is in Hong Kong and our China headquarters is in Hangzhou, Zhejiang.",
       "sections": [
         {
           "h": "Who we are",
           "p": [
-            "We identify mining projects with sound development potential, assess them and help move them forward. For each project, we bring together rights holders, investment capital, industrial partners and technical expertise to support strategic investment and joint development.",
-            "Our work centres on investment management, partner matching and deal structuring. We currently operate an asset-light model; direct mine operation is not our main business."
+            "We act as a strategic investor in mining assets, an organiser of industrial capital and a hands-on participant in project development. Our work is based on real mining interests, and combines capital, technology, industrial demand and development expertise to build value in those assets.",
+            "In Mozambique, we hold controlling and minority interests in 15 mining projects covering heavy mineral sands, gold, tanzanite, beryllium and tantalum-niobium. We are also evaluating an operating chrome mine in South Africa.",
+            "We work at three levels. Assets: we acquire mining interests with long-term commercial value through direct investment, controlling and minority stakes, and joint development. Capital: we bring in investors, industrial capital and downstream buyers suited to each asset’s stage and funding needs. Industry: we work with large mining engineering companies that have the qualifications and international experience to build mines, run mining and processing, and deliver product."
           ]
         },
         {
-          "h": "Three lines of business",
+          "h": "Three business segments",
           "p": [
-            "Joint mine development. We bring licence holders together with downstream industrial companies, investors and experienced mining teams. Licence holders get the resources they need to develop a project, and downstream companies get a reliable source of supply.",
-            "Mining rights transaction support. Using our international network, we connect rights holders with buyers, investors and strategic partners, identify suitable counterparties, support negotiations and help the parties reach agreement.",
-            "Strategic investment in mining projects. Depending on a project's resource base, stage and needs, we consider strategic equity stakes, joint ventures and co-investment, with the aim of building a diversified portfolio of mining interests over time."
+            "Mineral rights acquisition and asset portfolio. We deal directly with licence holders, mining companies and project developers to acquire mining interests with sound resources and development potential, and build a portfolio across regions, commodities and stages.",
+            "Industry and capital partnerships. Together with the Zheshang Capital Market Research Institute at Zhejiang University of Finance and Economics, we run project launches, industry forums and closed-door strategy sessions for mining companies, industrial investors and downstream buyers.",
+            "Joint mine development and full-cycle services. With licence holders, investors, downstream companies and large mining engineering companies, we co-invest in and jointly develop projects, from construction and mining through production management and product delivery."
           ]
         },
         {
           "h": "How we invest and evaluate",
           "p": [
             "We apply five tests: legal compliance, resource reliability, technical feasibility, economic viability and manageable risk. A good resource does not guarantee a good investment. Each project is assessed on its geology, technical feasibility, economics, legal and regulatory setting, and market conditions.",
-            "Evaluation covers four areas: geology and engineering, legal and compliance matters, financial and commercial assessment, and operational and environmental factors. Our team carries out this work and brings in independent specialists where required."
+            "We use a six-stage process: initial screening, preliminary due diligence, technical evaluation, legal and compliance review, investment and commercial assessment, and investment decision and execution. We make no major investment commitment without the necessary professional evaluation and internal approval."
           ]
         },
         {
           "h": "Regions and commodities",
           "p": [
-            "We focus on resource-rich regions, including Central Asia, Africa, North America and the Middle East. We also look at other markets where the quality of the project, the legal and policy environment and the commercial case justify it.",
+            "Building on our assets in Mozambique, we focus on Africa, Australia and Canada, South America, Central Asia and the Middle East, and enter other markets where the quality of the project, the legal and policy environment and the commercial case justify it.",
             "We work across commodities: precious metals (gold, silver, platinum group metals), base metals (copper, bauxite, zinc, lead), energy-transition and strategic minerals (lithium, nickel, cobalt, rare earths, graphite), and ferrous and industrial minerals (iron, chrome, manganese, phosphate)."
           ]
         },
@@ -1174,9 +1179,10 @@
           ]
         },
         {
-          "h": "Outlook",
+          "h": "Long-term vision",
           "p": [
-            "For now, we operate an asset-light model focused on finding and evaluating projects, matching partners and supporting joint development. As the business grows, we intend to take larger stakes in mining assets through strategic equity investment and joint ventures. Our long-term goal is to become an internationally competitive mining investment group."
+            "Our goal is to become an international mining investment group that can source assets worldwide, invest in them, bring in industrial capital and carry out development.",
+            "We build on quality mining assets, raise their value through technical work, expand development capacity with industrial capital, and earn recurring income from joint development across the full project cycle."
           ]
         }
       ],
@@ -1201,28 +1207,28 @@
       ],
       "ceoLabel": "Leadership",
       "ceoName": "Michelle Zhou",
-      "ceoTitle": "CEO, Zheshang Mining Investment Group Co., Ltd. | Partner, Xinhuan Capital | Associate Researcher, Zheshang Capital Market Research Institute, Zhejiang University of Finance and Economics",
+      "ceoTitle": "CEO, Zheshang Mining Investment Group Co., Ltd. | Associate Researcher, Zheshang Capital Market Research Institute, Zhejiang University of Finance and Economics | Partner, Xinhuan Capital",
       "ceoBio": [
-        "Michelle Zhou has extensive experience in mining investment and cross-border resource transactions. Her background spans industrial capital, academic research and international business, and her work connects mineral resources worldwide with Chinese industrial capital and technology.",
-        "She leads project development in Central Asia, Africa, North America, the Middle East and South America, across commodities including bauxite, lithium, copper, gold, rare earths and ferrous metals, with a long-term view extending beyond a single mining cycle. Her work centres on joint mine development, mining rights transactions and strategic equity investment in mining projects.",
-        "On each project, she puts compliance first and focuses on fundamental value. She coordinates geological and technical due diligence, legal and compliance reviews, commercial modelling and cross-border work, helping licence holders, industrial partners, investors and technical teams reach workable terms.",
-        "Drawing on the Zheshang Capital Market Research Institute's research platform, she follows global commodity cycles, national mining policies and changes in the industry. She is also developing a platform for closed-door executive meetings, project presentations and introductions between industry participants."
+        "Michelle Zhou works in global mining capital and cross-border resources. Her background combines industrial capital, mining strategy and international industrial cooperation, and she approaches the resource cycle from an investor’s perspective.",
+        "She follows industry cycles, policy changes and supply and demand in Africa, Central Asia, North America, the Middle East and South America, with a focus on bauxite, copper, lithium, gold and rare earths. Her work covers mineral rights acquisitions, joint development of mining projects, industrial equity investment and resource supply chains, linking mineral resources overseas with industrial capital, technology and downstream markets in China.",
+        "Across the full investment cycle, she starts from the commodity cycle and builds on compliance and risk control. She coordinates geological due diligence, cross-border legal structuring, commercial modelling and country risk assessment, weighs returns against delivery and cross-border risk, and helps licence holders, industrial companies, investors and technical teams work together.",
+        "She combines industry practice with academic research, following global commodity cycles, changes in national mining policy and shifts in international resource supply chains, and looks for mining investments with long-term cash flow, strategic resource value and potential for sustainable development."
       ]
     },
     "ja": {
       "title": "会社情報",
-      "lead": "ZS Mining Investment は、国際的な鉱業投資と資源統合に特化した投資会社です。世界の優良な鉱物資源と、中国の投資資本・産業技術・戦略パートナーをつなぐ信頼される架け橋となることを目指しています。",
+      "lead": "ZS Mining Investment は、国際的な鉱業投資と資源開発に特化した投資会社です。中国の投資資本・産業技術・戦略パートナーとともに、世界の優良な鉱物資源への投資と開発に取り組んでいます。",
       "sections": [
         {
           "h": "私たちについて",
           "p": [
-            "成長性の高い優良な鉱業プロジェクトを発掘・評価・推進します。投資管理、資源統合、プロジェクト協業を中核事業とし、鉱山の直接操業ではなくアセットライトの戦略をとっています。"
+            "成長性の高い優良な鉱業プロジェクトを発掘・評価・推進します。投資管理、プロジェクト開発、戦略的協業を中核事業としています。"
           ]
         },
         {
           "h": "三つの中核事業",
           "p": [
-            "鉱山の共同開発、鉱物資源取引の仲介、優良鉱業プロジェクトへの戦略投資の三つを柱としています。鉱業権者、事業会社、投資家、専門技術チームを結びつけ、案件ごとに適した協業の形を検討します。"
+            "鉱山の共同開発、鉱物資源取引、優良鉱業プロジェクトへの戦略投資の三つを柱としています。鉱業権者、事業会社、投資家、専門技術チームを結びつけ、案件ごとに適した協業の形を検討します。"
           ]
         },
         {
@@ -1261,23 +1267,23 @@
       "ceoName": "Michelle Zhou（周蘭）",
       "ceoTitle": "Zheshang Mining Investment Group Co., Ltd. CEO ｜ Xinhuan Capital パートナー ｜ 浙江財経大学 浙商資本市場研究院 副研究員",
       "ceoBio": [
-        "グローバルな鉱業投資とクロスボーダーの資源統合に長く携わり、中央アジア、アフリカ、北米、中東、南米などの国際鉱業市場に精通しています。戦略鉱物プロジェクトの共同開発、鉱業権取引、鉱業エクイティ投資に注力し、産業投資・学術研究・国際ビジネスの経験を生かして、プロジェクト全工程のデューデリジェンス、リスク判断、関係者間の調整を行います。"
+        "グローバルな鉱業投資とクロスボーダーの資源協力に長く携わり、中央アジア、アフリカ、北米、中東、南米などの国際鉱業市場に精通しています。戦略鉱物プロジェクトの共同開発、鉱業権取引、鉱業エクイティ投資に注力し、産業投資・学術研究・国際ビジネスの経験を生かして、プロジェクト全工程のデューデリジェンス、リスク判断、関係者間の調整を行います。"
       ]
     },
     "ko": {
       "title": "회사 소개",
-      "lead": "ZS Mining Investment는 국제 광업 투자와 자원 통합에 집중하는 투자 기업입니다. 전 세계의 우량 광물 자원과 중국의 투자 자본·산업 기술·전략적 파트너를 잇는 신뢰받는 가교가 되고자 합니다.",
+      "lead": "ZS Mining Investment는 국제 광업 투자와 자원 개발에 집중하는 투자 기업입니다. 중국의 투자 자본·산업 기술·전략적 파트너와 함께 전 세계의 우량 광물 자원에 투자하고 개발합니다.",
       "sections": [
         {
           "h": "우리는 누구인가",
           "p": [
-            "성장 잠재력이 높은 우량 광업 프로젝트를 발굴·평가·추진합니다. 투자 관리, 자원 통합, 프로젝트 협력을 핵심 사업으로 하며, 직접 광산 운영이 아닌 경자산 전략을 취합니다."
+            "성장 잠재력이 높은 우량 광업 프로젝트를 발굴·평가·추진합니다. 투자 관리, 프로젝트 개발, 전략적 협력을 핵심 사업으로 합니다."
           ]
         },
         {
           "h": "3대 핵심 사업",
           "p": [
-            "광산 공동 개발, 광물 자원 거래 중개, 우량 광업 프로젝트 전략 투자를 세 축으로 합니다. 광업권자, 산업 기업, 투자자, 전문 기술팀을 연결하고 프로젝트별로 적합한 협력 구조를 모색합니다."
+            "광산 공동 개발, 광물 자원 거래, 우량 광업 프로젝트 전략 투자를 세 축으로 합니다. 광업권자, 산업 기업, 투자자, 전문 기술팀을 연결하고 프로젝트별로 적합한 협력 구조를 모색합니다."
           ]
         },
         {
@@ -1316,7 +1322,7 @@
       "ceoName": "Michelle Zhou (周蘭)",
       "ceoTitle": "Zheshang Mining Investment Group Co., Ltd. CEO | Xinhuan Capital 파트너 | 저장재경대학 저상자본시장연구원 부연구원",
       "ceoBio": [
-        "글로벌 광업 투자와 국경 간 자원 통합 분야에서 오랫동안 활동해 왔으며, 중앙아시아, 아프리카, 북미, 중동, 남미 등 국제 광업 시장에 정통합니다. 전략 광물 프로젝트의 공동 개발, 광업권 거래, 광업 지분 투자에 집중하고, 산업 투자·학술 연구·국제 비즈니스 경험을 바탕으로 프로젝트 전 과정의 실사, 위험 판단, 이해관계자 조율을 수행합니다."
+        "글로벌 광업 투자와 국경 간 자원 협력 분야에서 오랫동안 활동해 왔으며, 중앙아시아, 아프리카, 북미, 중동, 남미 등 국제 광업 시장에 정통합니다. 전략 광물 프로젝트의 공동 개발, 광업권 거래, 광업 지분 투자에 집중하고, 산업 투자·학술 연구·국제 비즈니스 경험을 바탕으로 프로젝트 전 과정의 실사, 위험 판단, 이해관계자 조율을 수행합니다."
       ]
     },
     "fr": {
@@ -1327,7 +1333,7 @@
           "h": "Qui sommes-nous",
           "p": [
             "Nous repérons des projets miniers présentant un réel potentiel de développement, les évaluons et contribuons à leur avancement. Pour chaque projet, nous réunissons titulaires de droits, capitaux, partenaires industriels et compétences techniques afin d’accompagner l’investissement stratégique et le développement conjoint.",
-            "Notre activité porte sur la gestion d’investissements, la mise en relation de projets et de partenaires et la structuration d’opérations. Nous privilégions actuellement un modèle peu capitalistique ; l’exploitation directe de mines n’est pas notre activité principale."
+            "Notre activité porte sur la gestion d’investissements, le développement de projets et la structuration d’opérations."
           ]
         },
         {
@@ -1362,7 +1368,7 @@
         {
           "h": "Perspectives",
           "p": [
-            "Pour l’instant, nous privilégions un modèle peu capitalistique, centré sur la recherche et l’évaluation de projets, la mise en relation de partenaires et le développement conjoint. À mesure que l’activité se développera, nous comptons prendre des participations plus importantes dans des actifs miniers, par des investissements stratégiques et des coentreprises. Notre objectif à long terme est de devenir un groupe d’investissement minier compétitif à l’international."
+            "Pour l’instant, nous nous concentrons sur la recherche et l’évaluation de projets et sur le développement conjoint. À mesure que l’activité se développera, nous comptons prendre des participations plus importantes dans des actifs miniers, par des investissements stratégiques et des coentreprises. Notre objectif à long terme est de devenir un groupe d’investissement minier compétitif à l’international."
           ]
         }
       ],
@@ -1397,18 +1403,18 @@
     },
     "es": {
       "title": "Nosotros",
-      "lead": "ZS Mining Investment es una empresa de inversión centrada en la inversión minera internacional y la integración de recursos. Queremos ser un puente de confianza entre los recursos minerales de calidad de todo el mundo y el capital, la tecnología industrial y los socios estratégicos chinos.",
+      "lead": "ZS Mining Investment es una empresa de inversión centrada en la inversión minera internacional y el desarrollo de recursos. Junto con capital, tecnología industrial y socios estratégicos de China, invertimos en recursos minerales de calidad de todo el mundo y los desarrollamos.",
       "sections": [
         {
           "h": "Quiénes somos",
           "p": [
-            "Identificamos, evaluamos e impulsamos proyectos mineros de calidad con alto potencial. Nuestra actividad principal es la gestión de inversiones, la integración de recursos y la cooperación en proyectos, con una estrategia ligera en activos en lugar de la operación minera directa."
+            "Identificamos, evaluamos e impulsamos proyectos mineros de calidad con alto potencial. Nuestra actividad principal es la gestión de inversiones, el desarrollo de proyectos y la cooperación estratégica."
           ]
         },
         {
           "h": "Tres líneas de negocio",
           "p": [
-            "El desarrollo minero conjunto, la intermediación de recursos minerales y la inversión estratégica en proyectos mineros de calidad. Reunimos a titulares de derechos, empresas industriales, inversores y equipos técnicos, y buscamos para cada proyecto la estructura de cooperación adecuada."
+            "El desarrollo minero conjunto, las transacciones de recursos minerales y la inversión estratégica en proyectos mineros de calidad. Reunimos a titulares de derechos, empresas industriales, inversores y equipos técnicos, y buscamos para cada proyecto la estructura de cooperación adecuada."
           ]
         },
         {
@@ -1447,7 +1453,7 @@
       "ceoName": "Michelle Zhou",
       "ceoTitle": "CEO, Zheshang Mining Investment Group Co., Ltd. | Socia, Xinhuan Capital | Investigadora asociada, Zheshang Capital Market Research Institute, Zhejiang University of Finance and Economics",
       "ceoBio": [
-        "Michelle Zhou trabaja desde hace años en la inversión minera global y la integración transfronteriza de recursos, en los mercados mineros de Asia Central, África, Norteamérica, Oriente Medio y Sudamérica. Se dedica al desarrollo conjunto de proyectos de minerales estratégicos, las transacciones de derechos mineros y la inversión de capital en minería. Con experiencia en inversión industrial, investigación académica y negocios internacionales, dirige la due diligence integral de los proyectos, el análisis de riesgos y la coordinación entre las partes."
+        "Michelle Zhou trabaja desde hace años en la inversión minera global y la cooperación transfronteriza en recursos, en los mercados mineros de Asia Central, África, Norteamérica, Oriente Medio y Sudamérica. Se dedica al desarrollo conjunto de proyectos de minerales estratégicos, las transacciones de derechos mineros y la inversión de capital en minería. Con experiencia en inversión industrial, investigación académica y negocios internacionales, dirige la due diligence integral de los proyectos, el análisis de riesgos y la coordinación entre las partes."
       ]
     }
   },
@@ -1456,10 +1462,29 @@
       "label": "核心团队",
       "members": [
         {
-          "name": "叶华",
-          "title": "项目评估部经理（PED）｜采矿高级工程师",
+          "name": "阿明 Amin",
+          "title": "CEO 助理兼项目统筹与研究部负责人",
           "photos": [
-            "/team/ye-hua-portrait.jpg",
+            "/team/amin.jpg"
+          ],
+          "sections": [
+            {
+              "h": "",
+              "p": [
+                "拥有超过 20 年国际化工作经验，深耕全球资源贸易、矿业项目统筹、跨境商务拓展与企业管理领域。",
+                "曾创办并运营多家企业，历任多项高级管理岗位，在跨国矿业项目组织搭建、跨区域团队统筹、战略规划、项目全周期运营管理方面积淀深厚，擅长多方资源协调、复杂问题研判与落地推进。",
+                "曾任职北非大型铝资源产业链企业，统筹设备落地、中外技术团队协同、矿材供应链对接；在海外矿源开发、国际采购、跨境商务谈判、大宗资源贸易方面具备成熟实操经验。",
+                "在中国生活工作二十余年，深谙中外商务规则与跨文化合作逻辑。",
+                "精通多语种，具备极强的跨文化沟通、多方协调统筹与国际矿业项目商务推进能力。"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "叶华",
+          "title": "项目评估部负责人（PED）｜采矿高级工程师",
+          "photos": [
+            "/team/ye-hua-studio.jpg",
             "/team/ye-hua-1.jpg",
             "/team/ye-hua-2.jpg"
           ],
@@ -1492,6 +1517,24 @@
               ]
             }
           ]
+        },
+        {
+          "name": "周晨阳 Cleevens",
+          "title": "非洲矿业与自然资源投资顾问 ｜ 战略合作负责人",
+          "photos": [
+            "/team/cleevens.jpg"
+          ],
+          "sections": [
+            {
+              "h": "",
+              "p": [
+                "周晨阳深耕非洲自然资源跨境投资与国际矿业合规领域，具备国际化商务与国际法复合专业背景，专注非洲矿业项目投资研判、跨境商务布局与战略合作落地。",
+                "依托国际法专业功底及本土市场身份优势，精通非洲多国矿业立法、外资准入、矿权取得、环境合规、税收与跨境投资监管规则，熟稔中非跨境投资交易架构、风险隔离机制与争议解决路径，擅长为跨国矿业主体搭建合规可行的投资合作方案。",
+                "长期对接非洲优质矿产资源项目，主导矿权尽调、投资协议磋商、政企关系协调、市场研判及机构战略合作搭建，兼顾项目商业价值与可持续发展要求，推动中外资本、产业资源与非洲本土矿产资产高效结合，实现多方共赢的长期价值。",
+                "精通法语、英语及汉语，拥有全球化视野与极强的跨法域、跨文化商务协调能力，持续赋能中非矿业投资对接、商务谈判与战略伙伴体系建设，助力企业安全、高效地布局非洲资源赛道。"
+              ]
+            }
+          ]
         }
       ]
     },
@@ -1499,10 +1542,29 @@
       "label": "核心團隊",
       "members": [
         {
-          "name": "葉華",
-          "title": "項目評估部經理（PED）｜採礦高級工程師",
+          "name": "阿明 Amin",
+          "title": "CEO 助理兼項目統籌與研究部負責人",
           "photos": [
-            "/team/ye-hua-portrait.jpg",
+            "/team/amin.jpg"
+          ],
+          "sections": [
+            {
+              "h": "",
+              "p": [
+                "擁有超過 20 年國際化工作經驗，深耕全球資源貿易、礦業項目統籌、跨境商務拓展與企業管理領域。",
+                "曾創辦並運營多家企業，歷任多項高級管理崗位，在跨國礦業項目組織搭建、跨區域團隊統籌、戰略規劃、項目全週期運營管理方面積澱深厚，擅長多方資源協調、複雜問題研判與落地推進。",
+                "曾任職北非大型鋁資源產業鏈企業，統籌設備落地、中外技術團隊協同、礦材供應鏈對接；在海外礦源開發、國際採購、跨境商務談判、大宗資源貿易方面具備成熟實操經驗。",
+                "在中國生活工作二十餘年，深諳中外商務規則與跨文化合作邏輯。",
+                "精通多語種，具備極強的跨文化溝通、多方協調統籌與國際礦業項目商務推進能力。"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "葉華",
+          "title": "項目評估部負責人（PED）｜採礦高級工程師",
+          "photos": [
+            "/team/ye-hua-studio.jpg",
             "/team/ye-hua-1.jpg",
             "/team/ye-hua-2.jpg"
           ],
@@ -1535,6 +1597,24 @@
               ]
             }
           ]
+        },
+        {
+          "name": "周晨陽 Cleevens",
+          "title": "非洲礦業與自然資源投資顧問 ｜ 戰略合作負責人",
+          "photos": [
+            "/team/cleevens.jpg"
+          ],
+          "sections": [
+            {
+              "h": "",
+              "p": [
+                "周晨陽深耕非洲自然資源跨境投資與國際礦業合規領域，具備國際化商務與國際法復合專業背景，專注非洲礦業項目投資研判、跨境商務佈局與戰略合作落地。",
+                "依託國際法專業功底及本土市場身份優勢，精通非洲多國礦業立法、外資准入、礦權取得、環境合規、稅收與跨境投資監管規則，熟稔中非跨境投資交易架構、風險隔離機制與爭議解決路徑，擅長為跨國礦業主體搭建合規可行的投資合作方案。",
+                "長期對接非洲優質礦產資源項目，主導礦權盡調、投資協議磋商、政企關係協調、市場研判及機構戰略合作搭建，兼顧項目商業價值與可持續發展要求，推動中外資本、產業資源與非洲本土礦產資產高效結合，實現多方共贏的長期價值。",
+                "精通法語、英語及漢語，擁有全球化視野與極強的跨法域、跨文化商務協調能力，持續賦能中非礦業投資對接、商務談判與戰略夥伴體系建設，助力企業安全、高效地佈局非洲資源賽道。"
+              ]
+            }
+          ]
         }
       ]
     },
@@ -1542,10 +1622,29 @@
       "label": "Team",
       "members": [
         {
-          "name": "Ye Hua",
-          "title": "Manager, Project Evaluation Department (PED) | Senior Mining Engineer",
+          "name": "Amin",
+          "title": "Assistant to the CEO and Head of Project Coordination and Research",
           "photos": [
-            "/team/ye-hua-portrait.jpg",
+            "/team/amin.jpg"
+          ],
+          "sections": [
+            {
+              "h": "",
+              "p": [
+                "Amin has more than 20 years of international experience in resource trading, mining project coordination, cross-border business development and corporate management.",
+                "He has founded and run several companies and held a number of senior management positions. His experience covers organising multinational mining projects, coordinating teams across regions, strategic planning and managing projects through their full cycle.",
+                "He previously worked for a large aluminium company in North Africa, where he coordinated equipment installation, cooperation between Chinese and local technical teams and the supply of materials. He also has hands-on experience in overseas mineral sourcing, international procurement, cross-border negotiations and bulk commodity trading.",
+                "He has lived and worked in China for more than twenty years and knows business practice on both the Chinese and international sides.",
+                "He speaks several languages and works comfortably across cultures."
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Ye Hua",
+          "title": "Head of Project Evaluation Department (PED) | Senior Mining Engineer",
+          "photos": [
+            "/team/ye-hua-studio.jpg",
             "/team/ye-hua-1.jpg",
             "/team/ye-hua-2.jpg"
           ],
@@ -1578,6 +1677,24 @@
               ]
             }
           ]
+        },
+        {
+          "name": "Cleevens",
+          "title": "Adviser, African Mining and Natural Resources Investment | Head of Strategic Partnerships",
+          "photos": [
+            "/team/cleevens.jpg"
+          ],
+          "sections": [
+            {
+              "h": "",
+              "p": [
+                "Cleevens works on cross-border investment in African natural resources and on international mining compliance. With a background in international business and international law, he focuses on assessing mining investments in Africa, cross-border business development and strategic partnerships.",
+                "He is familiar with mining legislation, foreign investment access, the granting of mineral rights, environmental compliance, taxation and cross-border investment rules in a number of African countries, as well as deal structures, risk ring-fencing and dispute resolution in China–Africa investment. He helps international mining investors design workable and compliant structures.",
+                "He has long worked with mining projects in Africa, leading licence due diligence, negotiation of investment agreements, government and corporate relations, market assessment and institutional partnerships, with attention to both commercial value and sustainable development.",
+                "He is fluent in French, English and Chinese, and supports China–Africa mining investment, negotiations and partner networks across jurisdictions and cultures."
+              ]
+            }
+          ]
         }
       ]
     }
@@ -1605,7 +1722,7 @@
             },
             {
               "src": "/news/copper-2026/03.jpg",
-              "cap": "周蘭女士与 Amine 先生听取发言"
+              "cap": "周蘭女士与 Amin 先生听取发言"
             },
             {
               "src": "/news/copper-2026/07.jpg",
@@ -1659,7 +1776,7 @@
             {
               "h": "浙商矿业在会场",
               "p": [
-                "周蘭女士与其助理 Amine 先生全程参会。Amine 先生在浙商矿业同时负责项目统筹与研究工作。",
+                "周蘭女士与其助理 Amin 先生全程参会。Amin 先生在浙商矿业同时负责项目统筹与研究工作。",
                 "两人听取了多位嘉宾关于铜矿业发展前景的发言。会上谈到，单位用铜强度虽在持续优化，但人工智能数据中心、风光基地和电网升级正带来新增需求。",
                 "会议期间，两人结识了来自多个国家的业内同行，走访了参展的矿业服务企业，并与智利铜业委员会（Cochilco）代理执行副主席克劳迪娅·罗德里格斯·拉戈斯女士进行了交流。智利铜业委员会成立于 1976 年，是智利政府的矿业研究与政策咨询机构。"
               ]
@@ -1690,7 +1807,7 @@
             },
             {
               "src": "/news/copper-2026/03.jpg",
-              "cap": "周蘭女士與 Amine 先生聽取發言"
+              "cap": "周蘭女士與 Amin 先生聽取發言"
             },
             {
               "src": "/news/copper-2026/07.jpg",
@@ -1744,7 +1861,7 @@
             {
               "h": "浙商礦業在會場",
               "p": [
-                "周蘭女士與其助理 Amine 先生全程參會。Amine 先生在浙商礦業同時負責項目統籌與研究工作。",
+                "周蘭女士與其助理 Amin 先生全程參會。Amin 先生在浙商礦業同時負責項目統籌與研究工作。",
                 "兩人聽取了多位嘉賓關於銅礦業發展前景的發言。會上談到，單位用銅強度雖在持續優化，但人工智能數據中心、風光基地和電網升級正帶來新增需求。",
                 "會議期間，兩人結識了來自多個國家的業內同行，走訪了參展的礦業服務企業，並與智利銅業委員會（Cochilco）代理執行副主席克勞迪婭·羅德里格斯·拉戈斯女士進行了交流。智利銅業委員會成立於 1976 年，是智利政府的礦業研究與政策咨詢機構。"
               ]
@@ -1775,7 +1892,7 @@
             },
             {
               "src": "/news/copper-2026/03.jpg",
-              "cap": "Michelle Zhou and Amine in the audience"
+              "cap": "Michelle Zhou and Amin in the audience"
             },
             {
               "src": "/news/copper-2026/07.jpg",
@@ -1829,13 +1946,587 @@
             {
               "h": "ZS Mining Investment at the conference",
               "p": [
-                "Ms Zhou attended both days with her assistant Amine, whose work at ZS Mining Investment also includes project coordination and research.",
+                "Ms Zhou attended both days with her assistant Amin, whose work at ZS Mining Investment also includes project coordination and research.",
                 "They heard speakers discuss the outlook for copper mining. Copper intensity per unit continues to fall, speakers noted, but AI data centres, wind and solar bases and grid upgrades are adding new demand.",
                 "During the conference they met industry peers from several countries, visited mining service companies in the exhibition area, and spoke with Claudia Rodríguez Lagos, Acting Executive Vice President of the Chilean Copper Commission (Cochilco). Founded in 1976, Cochilco is the Chilean government's mining research and policy advisory body."
               ]
             }
           ]
         }
+      ]
+    }
+  },
+  "assets": {
+    "zh-cn": {
+      "label": "现有矿业资产",
+      "title": "莫桑比克：15 个控股及参股矿业项目",
+      "lead": "公司在莫桑比克的矿业投资布局涵盖重砂矿、黄金、坦桑石、铍及钽铌矿，其中控股项目 9 个、参股项目 6 个。",
+      "stats": [
+        [
+          "15",
+          "控股及参股项目"
+        ],
+        [
+          "2,299.5",
+          "项目覆盖面积（平方公里）"
+        ],
+        [
+          "12",
+          "采矿权项目"
+        ],
+        [
+          "3",
+          "探矿权项目"
+        ]
+      ],
+      "head": [
+        "矿种",
+        "持有方式",
+        "项目数量",
+        "面积（平方公里）",
+        "矿权性质"
+      ],
+      "rows": [
+        [
+          "重砂矿",
+          "控股",
+          "5",
+          "431.5",
+          "采矿权 4 · 探矿权 1"
+        ],
+        [
+          "黄金",
+          "控股",
+          "4",
+          "336",
+          "采矿权 2 · 探矿权 2"
+        ],
+        [
+          "黄金",
+          "参股",
+          "2",
+          "360",
+          "采矿权"
+        ],
+        [
+          "坦桑石",
+          "参股",
+          "1",
+          "693",
+          "采矿权"
+        ],
+        [
+          "铍矿",
+          "参股",
+          "1",
+          "156",
+          "采矿权"
+        ],
+        [
+          "钽矿",
+          "参股",
+          "1",
+          "150",
+          "采矿权"
+        ],
+        [
+          "钽铌矿",
+          "参股",
+          "1",
+          "173",
+          "采矿权"
+        ]
+      ],
+      "total": [
+        "合计",
+        "",
+        "15",
+        "2,299.5",
+        "采矿权 12 · 探矿权 3"
+      ],
+      "noteTitle": "南非 · 在产铬矿项目（评估中）",
+      "note": "公司正在评估位于南非西北省的在产铬矿投资项目。项目涉及面积约 30 平方公里，现有露天开采区域 4.92 公顷，规划建设年产 200 万吨铬精矿的露天矿山。公司将在完成现场踏勘和尽职调查后推进收购。"
+    },
+    "zh-hk": {
+      "label": "現有礦業資產",
+      "title": "莫桑比克：15 個控股及參股礦業項目",
+      "lead": "公司在莫桑比克的礦業投資佈局涵蓋重砂礦、黃金、坦桑石、鈹及鉭鈮礦，其中控股項目 9 個、參股項目 6 個。",
+      "stats": [
+        [
+          "15",
+          "控股及參股項目"
+        ],
+        [
+          "2,299.5",
+          "項目覆蓋面積（平方公里）"
+        ],
+        [
+          "12",
+          "採礦權項目"
+        ],
+        [
+          "3",
+          "探礦權項目"
+        ]
+      ],
+      "head": [
+        "礦種",
+        "持有方式",
+        "項目數量",
+        "面積（平方公里）",
+        "礦權性質"
+      ],
+      "rows": [
+        [
+          "重砂礦",
+          "控股",
+          "5",
+          "431.5",
+          "採礦權 4 · 探礦權 1"
+        ],
+        [
+          "黃金",
+          "控股",
+          "4",
+          "336",
+          "採礦權 2 · 探礦權 2"
+        ],
+        [
+          "黃金",
+          "參股",
+          "2",
+          "360",
+          "採礦權"
+        ],
+        [
+          "坦桑石",
+          "參股",
+          "1",
+          "693",
+          "採礦權"
+        ],
+        [
+          "鈹礦",
+          "參股",
+          "1",
+          "156",
+          "採礦權"
+        ],
+        [
+          "鉭礦",
+          "參股",
+          "1",
+          "150",
+          "採礦權"
+        ],
+        [
+          "鉭鈮礦",
+          "參股",
+          "1",
+          "173",
+          "採礦權"
+        ]
+      ],
+      "total": [
+        "合計",
+        "",
+        "15",
+        "2,299.5",
+        "採礦權 12 · 探礦權 3"
+      ],
+      "noteTitle": "南非 · 在產鉻礦項目（評估中）",
+      "note": "公司正在評估位於南非西北省的在產鉻礦投資項目。項目涉及面積約 30 平方公里，現有露天開採區域 4.92 公頃，規劃建設年產 200 萬噸鉻精礦的露天礦山。公司將在完成現場踏勘和盡職調查後推進收購。"
+    },
+    "en": {
+      "label": "Mining assets",
+      "title": "Mozambique: 15 controlled and minority-held mining projects",
+      "lead": "Our portfolio in Mozambique covers heavy mineral sands, gold, tanzanite, beryllium and tantalum-niobium: 9 projects in which we hold a controlling interest and 6 in which we hold a minority interest.",
+      "stats": [
+        [
+          "15",
+          "Controlled and minority-held projects"
+        ],
+        [
+          "2,299.5",
+          "Total area (km²)"
+        ],
+        [
+          "12",
+          "Mining licences"
+        ],
+        [
+          "3",
+          "Exploration licences"
+        ]
+      ],
+      "head": [
+        "Commodity",
+        "Interest",
+        "Projects",
+        "Area (km²)",
+        "Tenure"
+      ],
+      "rows": [
+        [
+          "Heavy mineral sands",
+          "Controlling",
+          "5",
+          "431.5",
+          "4 mining · 1 exploration"
+        ],
+        [
+          "Gold",
+          "Controlling",
+          "4",
+          "336",
+          "2 mining · 2 exploration"
+        ],
+        [
+          "Gold",
+          "Minority",
+          "2",
+          "360",
+          "Mining licence"
+        ],
+        [
+          "Tanzanite",
+          "Minority",
+          "1",
+          "693",
+          "Mining licence"
+        ],
+        [
+          "Beryllium",
+          "Minority",
+          "1",
+          "156",
+          "Mining licence"
+        ],
+        [
+          "Tantalum",
+          "Minority",
+          "1",
+          "150",
+          "Mining licence"
+        ],
+        [
+          "Tantalum-niobium",
+          "Minority",
+          "1",
+          "173",
+          "Mining licence"
+        ]
+      ],
+      "total": [
+        "Total",
+        "",
+        "15",
+        "2,299.5",
+        "12 mining · 3 exploration"
+      ],
+      "noteTitle": "South Africa · operating chrome mine (under evaluation)",
+      "note": "We are evaluating an investment in an operating chrome mine in North West Province, South Africa. The project covers about 30 km², with 4.92 hectares currently mined by open pit, and the plan is to build an open-pit mine producing 2 million tonnes of chrome concentrate a year. We will proceed with the acquisition once the site visit and due diligence are complete."
+    }
+  },
+  "plan": {
+    "zh-cn": {
+      "strengthsLabel": "核心竞争力",
+      "strengths": [
+        [
+          "实际矿业资产基础",
+          "公司现有控股及参股矿业项目，为后续资源开发、产业合作及资本运作提供资产基础，以真实、合法、可核实的矿业权益作为长期发展的根基。"
+        ],
+        [
+          "全球一手矿权获取能力",
+          "依托国际矿业合作网络、核心团队的海外矿业经验及持续拓展的全球资源渠道，直接获取优质矿业资产。"
+        ],
+        [
+          "专业矿业投资判断能力",
+          "核心团队具备长期国际矿业投资、矿山开发、地质工程评估、并购融资及企业运营经验，能够准确识别矿业项目的价值、风险及开发条件。"
+        ],
+        [
+          "产业需求与资本组织能力",
+          "通过矿业产业平台、资本市场研究合作及企业深度交流，建立覆盖矿权资源、投资资本及产业需求的合作体系，根据真实产业需求进行资源布局。"
+        ],
+        [
+          "大型矿业工程合作能力",
+          "与具备矿山开发及建设能力的大型矿业工程企业推进战略合作，构建覆盖矿山建设、采选生产及矿产品交付的专业执行体系。"
+        ],
+        [
+          "国际化与跨文化合作能力",
+          "核心团队拥有国际矿业投资、海外企业管理、跨境贸易、国际法及多语言商务沟通背景，能够在不同法律环境、商业文化及产业体系中组织和执行项目。"
+        ]
+      ],
+      "jointLabel": "矿业深度联营开发",
+      "jointTitle": "从资源评价到矿产品交付，全过程深度参与",
+      "jointLead": "公司以共同利益、长期合作和实际开发为基础，通过合理的投资结构与专业管理机制，深度参与矿业项目从资源评价到产品交付的全过程。",
+      "rolesTitle": "联营开发各方职责",
+      "roles": [
+        [
+          "矿权持有人",
+          "提供合法有效的矿业权益、地质资料及项目开发条件，根据合作协议参与项目股权及收益分配。"
+        ],
+        [
+          "产业资本与战略投资者",
+          "根据项目资金需求、商业可行性及风险收益条件，提供项目建设和开发资金。"
+        ],
+        [
+          "下游需求企业",
+          "根据原材料采购需求、生产规模及供应战略，通过股权投资、预付款、开发资金投入、长期采购等方式参与矿业项目。"
+        ],
+        [
+          "大型矿业工程及专业开发企业",
+          "根据项目实际需求，参与地质勘探、矿山设计、工程建设、设备配置、采选生产、运营管理及相关专业服务。"
+        ],
+        [
+          "浙商矿业",
+          "负责矿业资产获取、项目研究、投资结构设计、资本组织、开发方案协调、工程合作安排、项目全过程管理及矿产品交付协调，并根据具体项目的投资结构持有相应的资产权益或商业收益权。"
+        ]
+      ],
+      "stepsTitle": "矿山全流程开发服务",
+      "steps": [
+        "全球矿权获取与矿业资产筛选",
+        "矿权真实性及合法性核查",
+        "地质勘探与资源储量评价",
+        "技术及投资可行性研究",
+        "项目股权与资本结构设计",
+        "开发资金组织与融资协调",
+        "矿山工程设计",
+        "工程招投标与建设管理",
+        "采矿工程及选矿系统建设",
+        "矿山生产与运营管理",
+        "产品质量与产量管理",
+        "运输物流及矿产品交付",
+        "长期采购与产业供应链合作",
+        "项目经营分析与资产价值管理"
+      ],
+      "valueLabel": "合作伙伴价值",
+      "value": [
+        [
+          "战略投资者",
+          "参与一个以真实矿业资产为基础、具有全球资源获取能力及持续项目开发潜力的矿业投资体系，可在企业层面或具体矿业项目层面开展投资合作。"
+        ],
+        [
+          "矿权持有人",
+          "通过专业评估、开发方案设计、资本组织及矿山建设合作，帮助具备商业开发条件的矿业资源实现价值，推动矿业资产进入实际开发及生产阶段。"
+        ],
+        [
+          "下游产业企业",
+          "通过全球资源获取与矿业深度联营，提供从原材料需求研究到海外矿业项目开发的综合解决方案，优化长期原材料供应体系，增强资源保障能力。"
+        ],
+        [
+          "矿业工程企业",
+          "通过获取矿业资产、组织开发资本及匹配产业需求，创造具有实际开发条件的国际项目合作机会，共同推动海外矿山建设及专业开发业务。"
+        ],
+        [
+          "专业机构",
+          "欢迎研究机构、金融机构、法律服务机构、地质技术机构及其他专业合作伙伴参与国际矿业投资和开发体系建设。"
+        ]
+      ],
+      "inviteTitle": "合作邀请",
+      "invite": [
+        "浙商矿业诚邀全球矿权持有人、矿业企业、战略投资机构、产业资本、工程技术企业及下游产业合作伙伴，共同探索具有商业价值与长期发展潜力的矿业投资机会。",
+        "我们期待与合作伙伴建立超越单次交易的战略合作关系，通过资源共享、资本协同、专业开发与长期利益结合，共同推动优质矿产资源向实际产业价值转化。"
+      ]
+    },
+    "zh-hk": {
+      "strengthsLabel": "核心競爭力",
+      "strengths": [
+        [
+          "實際礦業資產基礎",
+          "公司現有控股及參股礦業項目，為後續資源開發、產業合作及資本運作提供資產基礎，以真實、合法、可覈實的礦業權益作為長期發展的根基。"
+        ],
+        [
+          "全球一手礦權獲取能力",
+          "依託國際礦業合作網絡、核心團隊的海外礦業經驗及持續拓展的全球資源渠道，直接獲取優質礦業資產。"
+        ],
+        [
+          "專業礦業投資判斷能力",
+          "核心團隊具備長期國際礦業投資、礦山開發、地質工程評估、並購融資及企業運營經驗，能夠準確識別礦業項目的價值、風險及開發條件。"
+        ],
+        [
+          "產業需求與資本組織能力",
+          "通過礦業產業平台、資本市場研究合作及企業深度交流，建立覆蓋礦權資源、投資資本及產業需求的合作體系，根據真實產業需求進行資源佈局。"
+        ],
+        [
+          "大型礦業工程合作能力",
+          "與具備礦山開發及建設能力的大型礦業工程企業推進戰略合作，構建覆蓋礦山建設、採選生產及礦產品交付的專業執行體系。"
+        ],
+        [
+          "國際化與跨文化合作能力",
+          "核心團隊擁有國際礦業投資、海外企業管理、跨境貿易、國際法及多語言商務溝通背景，能夠在不同法律環境、商業文化及產業體系中組織和執行項目。"
+        ]
+      ],
+      "jointLabel": "礦業深度聯營開發",
+      "jointTitle": "從資源評價到礦產品交付，全過程深度參與",
+      "jointLead": "公司以共同利益、長期合作和實際開發為基礎，通過合理的投資結構與專業管理機制，深度參與礦業項目從資源評價到產品交付的全過程。",
+      "rolesTitle": "聯營開發各方職責",
+      "roles": [
+        [
+          "礦權持有人",
+          "提供合法有效的礦業權益、地質資料及項目開發條件，根據合作協議參與項目股權及收益分配。"
+        ],
+        [
+          "產業資本與戰略投資者",
+          "根據項目資金需求、商業可行性及風險收益條件，提供項目建設和開發資金。"
+        ],
+        [
+          "下游需求企業",
+          "根據原材料採購需求、生產規模及供應戰略，通過股權投資、預付款、開發資金投入、長期採購等方式參與礦業項目。"
+        ],
+        [
+          "大型礦業工程及專業開發企業",
+          "根據項目實際需求，參與地質勘探、礦山設計、工程建設、設備配置、採選生產、運營管理及相關專業服務。"
+        ],
+        [
+          "浙商礦業",
+          "負責礦業資產獲取、項目研究、投資結構設計、資本組織、開發方案協調、工程合作安排、項目全過程管理及礦產品交付協調，並根據具體項目的投資結構持有相應的資產權益或商業收益權。"
+        ]
+      ],
+      "stepsTitle": "礦山全流程開發服務",
+      "steps": [
+        "全球礦權獲取與礦業資產篩選",
+        "礦權真實性及合法性核查",
+        "地質勘探與資源儲量評價",
+        "技術及投資可行性研究",
+        "項目股權與資本結構設計",
+        "開發資金組織與融資協調",
+        "礦山工程設計",
+        "工程招投標與建設管理",
+        "採礦工程及選礦系統建設",
+        "礦山生產與運營管理",
+        "產品質素與產量管理",
+        "運輸物流及礦產品交付",
+        "長期採購與產業供應鏈合作",
+        "項目經營分析與資產價值管理"
+      ],
+      "valueLabel": "合作夥伴價值",
+      "value": [
+        [
+          "戰略投資者",
+          "參與一個以真實礦業資產為基礎、具有全球資源獲取能力及持續項目開發潛力的礦業投資體系，可在企業層面或具體礦業項目層面開展投資合作。"
+        ],
+        [
+          "礦權持有人",
+          "通過專業評估、開發方案設計、資本組織及礦山建設合作，幫助具備商業開發條件的礦業資源實現價值，推動礦業資產進入實際開發及生產階段。"
+        ],
+        [
+          "下游產業企業",
+          "通過全球資源獲取與礦業深度聯營，提供從原材料需求研究到海外礦業項目開發的綜合解決方案，優化長期原材料供應體系，增強資源保障能力。"
+        ],
+        [
+          "礦業工程企業",
+          "通過獲取礦業資產、組織開發資本及匹配產業需求，創造具有實際開發條件的國際項目合作機會，共同推動海外礦山建設及專業開發業務。"
+        ],
+        [
+          "專業機構",
+          "歡迎研究機構、金融機構、法律服務機構、地質技術機構及其他專業合作夥伴參與國際礦業投資和開發體系建設。"
+        ]
+      ],
+      "inviteTitle": "合作邀請",
+      "invite": [
+        "浙商礦業誠邀全球礦權持有人、礦業企業、戰略投資機構、產業資本、工程技術企業及下游產業合作夥伴，共同探索具有商業價值與長期發展潛力的礦業投資機會。",
+        "我們期待與合作夥伴建立超越單次交易的戰略合作關係，通過資源共享、資本協同、專業開發與長期利益結合，共同推動優質礦產資源向實際產業價值轉化。"
+      ]
+    },
+    "en": {
+      "strengthsLabel": "Strengths",
+      "strengths": [
+        [
+          "Real mining assets",
+          "Our controlled and minority-held mining projects are the base for further development, industrial partnerships and capital work. We build on mining interests that are real, lawful and verifiable."
+        ],
+        [
+          "Direct access to mineral rights",
+          "Through our international network, our team’s experience overseas and a growing set of sourcing channels, we acquire mining assets directly from their holders."
+        ],
+        [
+          "Mining investment judgement",
+          "Our core team has long experience in international mining investment, mine development, geological and engineering evaluation, M&A, financing and operations, and can assess a project’s value, risks and development conditions."
+        ],
+        [
+          "Industrial demand and capital",
+          "Through our industry platform, capital market research partnerships and close contact with companies, we link mineral rights, investment capital and industrial demand, and plan our portfolio around real demand."
+        ],
+        [
+          "Mining engineering partnerships",
+          "We are building strategic partnerships with large mining engineering companies to cover mine construction, mining and processing, and product delivery."
+        ],
+        [
+          "International, cross-cultural team",
+          "Our team’s background spans international mining investment, overseas corporate management, cross-border trade, international law and multilingual business, so we can organise and deliver projects across legal systems and business cultures."
+        ]
+      ],
+      "jointLabel": "Joint mine development",
+      "jointTitle": "Involved throughout, from resource evaluation to product delivery",
+      "jointLead": "We work on the basis of shared interests, long-term cooperation and actual development. With a sound investment structure and professional management, we take part in each project from resource evaluation through to product delivery.",
+      "rolesTitle": "Who does what",
+      "roles": [
+        [
+          "Licence holders",
+          "Contribute valid mining interests, geological data and the conditions for development, and share in equity and returns under the cooperation agreement."
+        ],
+        [
+          "Industrial capital and strategic investors",
+          "Provide construction and development funding according to the project’s needs, commercial viability and risk-return profile."
+        ],
+        [
+          "Downstream companies",
+          "Take part through equity investment, prepayments, development funding or long-term offtake, according to their raw material needs, production scale and supply strategy."
+        ],
+        [
+          "Mining engineering and development companies",
+          "Carry out exploration, mine design, construction, equipment, mining and processing, operations and related services as the project requires."
+        ],
+        [
+          "ZS Mining Investment",
+          "Acquires the asset, studies the project, designs the investment structure, organises capital, coordinates the development plan and engineering partners, manages the project throughout and coordinates product delivery. We hold the asset interest or commercial rights set out in each project’s structure."
+        ]
+      ],
+      "stepsTitle": "Full-cycle mine development services",
+      "steps": [
+        "Sourcing and screening mineral rights and assets",
+        "Verifying title and legal standing",
+        "Exploration and resource evaluation",
+        "Technical and investment feasibility studies",
+        "Equity and capital structure design",
+        "Organising development funding and financing",
+        "Mine engineering design",
+        "Tendering and construction management",
+        "Mining works and processing plant construction",
+        "Mine production and operations management",
+        "Product quality and output management",
+        "Transport, logistics and product delivery",
+        "Long-term offtake and supply chain cooperation",
+        "Project performance analysis and asset value management"
+      ],
+      "valueLabel": "What partners gain",
+      "value": [
+        [
+          "Strategic investors",
+          "A way into a mining investment business built on real assets, with worldwide sourcing and a continuing pipeline of projects. Investors can take part at company level or in individual projects."
+        ],
+        [
+          "Licence holders",
+          "Professional evaluation, development planning, capital and mine construction partners that help a commercially viable resource move into development and production."
+        ],
+        [
+          "Downstream companies",
+          "An integrated route from raw material planning to overseas mine development, improving long-term supply and resource security."
+        ],
+        [
+          "Mining engineering companies",
+          "International projects with real conditions for development, created by acquiring assets, organising capital and matching industrial demand, and built together with us."
+        ],
+        [
+          "Professional firms",
+          "Research institutes, financial institutions, law firms, geological and technical consultancies and other specialists are welcome to work with us on international mining investment and development."
+        ]
+      ],
+      "inviteTitle": "Work with us",
+      "invite": [
+        "ZS Mining Investment invites licence holders, mining companies, strategic investors, industrial capital, engineering companies and downstream partners worldwide to explore mining investments with commercial value and long-term potential.",
+        "We look for partnerships that go beyond a single transaction, combining shared resources, capital, professional development and long-term interests to turn quality mineral resources into industrial value."
       ]
     }
   }

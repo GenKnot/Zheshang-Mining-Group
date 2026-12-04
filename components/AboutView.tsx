@@ -4,7 +4,7 @@ import Link from 'next/link';
 import { useEffect, useRef, useState } from 'react';
 import type { Lang } from '../lib/content';
 import { ELEMENTS, more } from '../lib/content-more';
-import { about, extraLang, team, ui } from '../lib/site';
+import { about, assets, extraLang, plan, team, ui } from '../lib/site';
 import { view } from '../lib/store';
 import Label from './Label';
 import PageHero from './PageHero';
@@ -16,6 +16,9 @@ export default function AboutView({ lang }: { lang: Lang }) {
   const a = about[lang];
   const m = more[lang];
   const tm = team(lang);
+  const as = assets(lang);
+  const pl = plan(lang);
+  const xl = extraLang(lang) === lang ? undefined : 'en';
   const steps = a.sections.slice(0, STEPS);
   // 前几节的第一段已经放进跟钻那一段，正文里只接着写余下的内容
   const rest = a.sections
@@ -122,6 +125,125 @@ export default function AboutView({ lang }: { lang: Lang }) {
         </div>
       </section>
 
+      {/* 现有矿业资产：四个数字、按矿种的明细表、在评估项目 */}
+      <section className="pd-block" lang={extraLang(lang) === lang ? undefined : 'en'}>
+        <div data-reveal>
+          <Label>{as.label}</Label>
+        </div>
+        <div className="assets" data-reveal>
+          <header className="assets-head">
+            <h2>{as.title}</h2>
+            <p>{as.lead}</p>
+          </header>
+          <dl className="assets-stats">
+            {as.stats.map(([v, k]) => (
+              <div key={k}>
+                <dd>{v}</dd>
+                <dt>{k}</dt>
+              </div>
+            ))}
+          </dl>
+          <div className="assets-table">
+            <table>
+              <thead>
+                <tr>
+                  {as.head.map((h) => (
+                    <th key={h}>{h}</th>
+                  ))}
+                </tr>
+              </thead>
+              <tbody>
+                {as.rows.map((r) => (
+                  <tr key={r[0] + r[1]}>
+                    {r.map((c, i) => (
+                      <td key={as.head[i]}>{c}</td>
+                    ))}
+                  </tr>
+                ))}
+              </tbody>
+              <tfoot>
+                <tr>
+                  {as.total.map((c, i) => (
+                    <td key={as.head[i]}>{c}</td>
+                  ))}
+                </tr>
+              </tfoot>
+            </table>
+          </div>
+          <div className="assets-note">
+            <h3>{as.noteTitle}</h3>
+            <p>{as.note}</p>
+          </div>
+        </div>
+      </section>
+
+      <section className="pd-block" lang={xl}>
+        <div data-reveal>
+          <Label>{pl.strengthsLabel}</Label>
+        </div>
+        <div className="depts three">
+          {pl.strengths.map(([k, d], i) => (
+            <div key={k} data-reveal style={{ transitionDelay: `${(i % 3) * 0.08}s` }}>
+              <small>{pad(i + 1)}</small>
+              <strong>{k}</strong>
+              <span>{d}</span>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      {/* 联营开发：各方职责在左，全流程十四个环节在右 */}
+      <section className="pd-block" lang={xl}>
+        <div data-reveal>
+          <Label>{pl.jointLabel}</Label>
+        </div>
+        <div className="assets joint" data-reveal>
+          <header className="assets-head">
+            <h2>{pl.jointTitle}</h2>
+            <p>{pl.jointLead}</p>
+          </header>
+          <div className="joint-body">
+            <div>
+              <h3>{pl.rolesTitle}</h3>
+              <dl className="joint-roles">
+                {pl.roles.map(([k, d]) => (
+                  <div key={k}>
+                    <dt>{k}</dt>
+                    <dd>{d}</dd>
+                  </div>
+                ))}
+              </dl>
+            </div>
+            <div>
+              <h3>{pl.stepsTitle}</h3>
+              <ol className="joint-steps">
+                {pl.steps.map((x, i) => (
+                  <li key={x}>
+                    <small>{pad(i + 1)}</small>
+                    {x}
+                  </li>
+                ))}
+              </ol>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section className="pd-block" lang={xl}>
+        <div data-reveal>
+          <Label>{pl.valueLabel}</Label>
+        </div>
+        <div className="depts three">
+          {pl.value.map(([k, d], i) => (
+            <div key={k} data-reveal style={{ transitionDelay: `${(i % 3) * 0.08}s` }}>
+              <small>{pad(i + 1)}</small>
+              <strong>{k}</strong>
+              <span>{d}</span>
+            </div>
+          ))}
+        </div>
+      </section>
+
       <section className="pd-block">
         <div data-reveal>
           <Label>{a.deptLabel}</Label>
@@ -143,6 +265,7 @@ export default function AboutView({ lang }: { lang: Lang }) {
         </div>
         <article className="member" data-reveal>
           <div className="member-photos">
+            <img src="/team/ceo-portrait.jpg" alt={a.ceoName} loading="lazy" style={{ objectPosition: '50% 18%' }} />
             <img src="/team/ceo-office.jpg" alt={a.ceoName} loading="lazy" style={{ objectPosition: '62% 50%' }} />
           </div>
           <div className="ceo">
@@ -181,6 +304,17 @@ export default function AboutView({ lang }: { lang: Lang }) {
             </div>
           </article>
         ))}
+      </section>
+
+      <section className="pd-block" lang={xl}>
+        <div data-reveal>
+          <Label>{pl.inviteTitle}</Label>
+        </div>
+        <div className="invite" data-reveal>
+          {pl.invite.map((x) => (
+            <p key={x}>{x}</p>
+          ))}
+        </div>
       </section>
 
       <section className="cpage-back">

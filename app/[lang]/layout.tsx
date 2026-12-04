@@ -1,7 +1,7 @@
 import type { Metadata, Viewport } from 'next';
 import { notFound } from 'next/navigation';
 import { HTML_LANG, LANGS, type Lang } from '../../lib/content';
-import { orgJsonLd, pageMeta, SITE_URL } from '../../lib/seo';
+import { orgJsonLd, pageMeta, siteJsonLd, SITE_URL } from '../../lib/seo';
 import { ui } from '../../lib/site';
 import './globals.css';
 
@@ -36,6 +36,7 @@ export default async function RootLayout({ children, params }: Props & { childre
           <style>{`[data-reveal],.rise,.nav,.readout{opacity:1!important;transform:none!important;animation:none!important}.mask>span{animation:none!important}.loader{display:none!important}`}</style>
         </noscript>
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(orgJsonLd(lang as Lang)) }} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(siteJsonLd(lang as Lang)) }} />
         {children}
       </body>
     </html>

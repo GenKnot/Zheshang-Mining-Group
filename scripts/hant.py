@@ -7,7 +7,7 @@
 import json, subprocess, sys, tempfile, os
 
 # 逐字转换之后，再把常见用词换成香港的习惯写法
-TERMS = [('併發布', '並發佈'), ('併發佈', '並發佈'), ('聯繫', '聯絡'), ('信息', '資訊'), ('項目', '項目'), ('質量', '質素'), ('網絡', '網絡'), ('裡', '裏')]
+TERMS = [('併發布', '並發佈'), ('併發佈', '並發佈'), ('聯繫', '聯絡'), ('信息', '資訊'), ('項目', '項目'), ('質量', '質素'), ('網絡', '網絡'), ('裡', '裏'), ('周蘭（周蘭）', '周蘭 ')]
 
 def to_hant(text):
     with tempfile.NamedTemporaryFile('w', suffix='.txt', delete=False, encoding='utf-8') as f:
