@@ -96,7 +96,7 @@
       "cta1": "查看项目库",
       "cta2": "联系我们",
       "aboutTitle": "面向全球的矿业投资与开发企业",
-      "aboutBody": "浙商矿业（亦称浙商矿投，ZSMI / ZSKT）是一家专注于国际矿业投资与开发的投资企业，国际总部设于中国香港，中国总部设于浙江杭州。公司已在非洲莫桑比克形成涵盖重砂矿、黄金、宝石及稀有金属的矿业投资布局，拥有十余个控股及参股项目，项目覆盖面积逾 2,000 平方公里。",
+      "aboutBody": "浙商矿业（亦称浙商矿投，ZSMI / ZSKT）是一家专注于国际矿业投资与开发的投资企业，国际总部设于中国香港，中国总部设于浙江杭州。公司的矿业项目组合覆盖五大洲 20 多个国家、30 余个矿业项目，其中在非洲莫桑比克直接控股及参股十余个项目，项目覆盖面积逾 2,000 平方公里。",
       "aboutMore": "了解公司",
       "bizLabel": "三大业务板块",
       "biz": [
@@ -156,7 +156,7 @@
       "cta1": "View projects",
       "cta2": "Contact us",
       "aboutTitle": "An international mining investment and development company",
-      "aboutBody": "ZS Mining Investment (ZSMI, ZSKT Group) is an investment company active in international mining, with its international headquarters in Hong Kong and its China headquarters in Hangzhou. In Mozambique, we hold controlling and minority interests in more than ten mining projects covering heavy mineral sands, gold, gemstones and rare metals, over a total area of more than 2,000 km².",
+      "aboutBody": "ZS Mining Investment (ZSMI, ZSKT Group) is an investment company active in international mining, with its international headquarters in Hong Kong and its China headquarters in Hangzhou. Our portfolio covers more than 30 mining projects in over 20 countries on five continents. In Mozambique, we hold controlling and minority interests in more than ten projects, over a total area of more than 2,000 km².",
       "aboutMore": "About the company",
       "bizLabel": "What we do",
       "biz": [
@@ -850,7 +850,7 @@
           "h": "我们是谁",
           "p": [
             "公司定位于全球矿业资产战略投资商、产业资本组织者及矿业项目深度开发参与者，以实际矿业权益为基础，通过资本、技术、产业需求和专业开发能力的结合，深度参与矿业资产价值创造过程。",
-            "公司已在非洲莫桑比克形成涵盖重砂矿、黄金、宝石及稀有金属的矿业投资布局，拥有十余个控股及参股项目，并正在推进南非在产铬矿项目的投资评估。",
+            "公司的矿业项目组合覆盖五大洲 20 多个国家、30 余个矿业项目，其中在非洲莫桑比克直接控股及参股十余个项目，矿种包括重砂矿、黄金、宝石及稀有金属，并正在推进南非在产铬矿项目的投资评估。",
             "资产层：通过自主投资、控股、参股及合作开发，获取具有长期商业价值的矿业资产权益。资本层：根据矿业资产的发展阶段与资金需求，引入具有战略协同价值的投资机构、产业资本及下游需求企业。产业层：与具备专业资质和国际项目执行经验的大型矿业工程企业合作，推动矿山建设、采选生产及矿产品交付。"
           ]
         },
@@ -928,7 +928,7 @@
           "h": "Who we are",
           "p": [
             "We act as a strategic investor in mining assets, an organiser of industrial capital and a hands-on participant in project development. Our work is based on real mining interests, and combines capital, technology, industrial demand and development expertise to build value in those assets.",
-            "In Mozambique, we hold controlling and minority interests in more than ten mining projects covering heavy mineral sands, gold, gemstones and rare metals. We are also evaluating an operating chrome mine in South Africa.",
+            "Our portfolio covers more than 30 mining projects in over 20 countries on five continents. In Mozambique, we hold controlling and minority interests in more than ten projects covering heavy mineral sands, gold, gemstones and rare metals. We are also evaluating an operating chrome mine in South Africa.",
             "We work at three levels. Assets: we acquire mining interests with long-term commercial value through direct investment, controlling and minority stakes, and joint development. Capital: we bring in investors, industrial capital and downstream buyers suited to each asset’s stage and funding needs. Industry: we work with large mining engineering companies that have the qualifications and international experience to build mines, run mining and processing, and deliver product."
           ]
         },
@@ -1267,9 +1267,7 @@
           "name": "叶华",
           "title": "项目评估部负责人（PED）｜采矿高级工程师",
           "photos": [
-            "/team/ye-hua-studio.jpg",
-            "/team/ye-hua-1.jpg",
-            "/team/ye-hua-2.jpg"
+            "/team/ye-hua-studio.jpg"
           ],
           "sections": [
             {
@@ -1347,9 +1345,7 @@
           "name": "Ye Hua",
           "title": "Head of Project Evaluation Department (PED) | Senior Mining Engineer",
           "photos": [
-            "/team/ye-hua-studio.jpg",
-            "/team/ye-hua-1.jpg",
-            "/team/ye-hua-2.jpg"
+            "/team/ye-hua-studio.jpg"
           ],
           "sections": [
             {
@@ -1576,58 +1572,98 @@
   },
   "assets": {
     "zh-cn": {
-      "label": "现有矿业资产",
-      "title": "莫桑比克：十余个控股及参股矿业项目",
-      "lead": "公司在莫桑比克的矿业投资布局覆盖多个矿种，包括控股项目和参股项目，多数项目已取得采矿权。",
+      "label": "全球矿业资产与项目布局",
+      "title": "五大洲 20 多个国家，30 余个矿业项目",
+      "lead": "公司的矿业项目组合覆盖非洲、南美、北美、亚洲和大洋洲，既包括公司直接控股、参股的矿业资产，也包括正在推进投资评估与联合开发的项目，矿种涵盖贵金属、有色金属、黑色金属、能源转型与战略性矿产。",
       "stats": [
         [
-          "10+",
-          "控股及参股项目"
+          "30+",
+          "全球矿业项目"
         ],
         [
-          "2,000+",
-          "项目覆盖面积（平方公里）"
+          "20+",
+          "国家和地区"
         ],
         [
-          "多矿种",
-          "贵金属、重砂矿、宝石及稀有金属"
+          "5",
+          "大洲"
+        ],
+        [
+          "20+",
+          "矿种"
         ]
       ],
       "minerals": [
-        "重砂矿",
-        "黄金",
-        "宝石",
-        "稀有金属"
+        "非洲",
+        "南美洲",
+        "北美洲",
+        "中亚",
+        "蒙古",
+        "东南亚",
+        "南亚",
+        "大洋洲"
       ],
-      "noteTitle": "南非 · 在产铬矿项目（评估中）",
-      "note": "公司正在评估南非的在产铬矿投资项目，将在完成现场踏勘和尽职调查后推进收购。"
+      "notes": [
+        [
+          "莫桑比克 · 控股及参股资产",
+          "公司在莫桑比克直接控股及参股十余个矿业项目，项目覆盖面积逾 2,000 平方公里，矿种包括重砂矿、黄金、宝石及稀有金属，多数项目已取得采矿权。"
+        ],
+        [
+          "南非 · 在产铬矿项目",
+          "公司正在推进南非在产铬矿项目的投资评估，将在完成现场踏勘和尽职调查后推进收购。"
+        ],
+        [
+          "全球项目储备",
+          "在南美、中亚、蒙古、东南亚、北美和大洋洲等地区，公司持续推进金、铜、锂、稀土、钨、钾盐等矿种项目的评估、投资与联合开发。"
+        ]
+      ]
     },
     "en": {
-      "label": "Mining assets",
-      "title": "Mozambique: more than ten controlled and minority-held mining projects",
-      "lead": "Our portfolio in Mozambique spans several commodities and includes both controlling and minority interests. Most of the projects hold mining licences.",
+      "label": "Global assets and project portfolio",
+      "title": "More than 30 mining projects in over 20 countries on five continents",
+      "lead": "Our portfolio spans Africa, South America, North America, Asia and Oceania. It includes mining assets in which we hold controlling or minority interests, as well as projects we are evaluating for investment and joint development, across precious metals, base metals, ferrous metals, and energy-transition and strategic minerals.",
       "stats": [
         [
-          "10+",
-          "Controlled and minority-held projects"
+          "30+",
+          "Mining projects worldwide"
         ],
         [
-          "2,000+",
-          "Total area (km²)"
+          "20+",
+          "Countries and regions"
         ],
         [
-          "Multiple",
-          "Commodities: precious metals, heavy mineral sands, gemstones and rare metals"
+          "5",
+          "Continents"
+        ],
+        [
+          "20+",
+          "Commodities"
         ]
       ],
       "minerals": [
-        "Heavy mineral sands",
-        "Gold",
-        "Gemstones",
-        "Rare metals"
+        "Africa",
+        "South America",
+        "North America",
+        "Central Asia",
+        "Mongolia",
+        "Southeast Asia",
+        "South Asia",
+        "Oceania"
       ],
-      "noteTitle": "South Africa · operating chrome mine (under evaluation)",
-      "note": "We are evaluating an investment in an operating chrome mine in South Africa, and will proceed with the acquisition once the site visit and due diligence are complete."
+      "notes": [
+        [
+          "Mozambique · controlled and minority-held assets",
+          "In Mozambique we hold controlling and minority interests in more than ten mining projects covering over 2,000 km², in heavy mineral sands, gold, gemstones and rare metals. Most of them hold mining licences."
+        ],
+        [
+          "South Africa · operating chrome mine",
+          "We are evaluating an investment in an operating chrome mine in South Africa and will proceed with the acquisition once the site visit and due diligence are complete."
+        ],
+        [
+          "Global project pipeline",
+          "In South America, Central Asia, Mongolia, Southeast Asia, North America and Oceania, we continue to evaluate, invest in and jointly develop gold, copper, lithium, rare earth, tungsten and potash projects."
+        ]
+      ]
     }
   },
   "plan": {

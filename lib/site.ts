@@ -157,8 +157,7 @@ export type Assets = {
   lead: string;
   stats: string[][];
   minerals: string[];
-  noteTitle: string;
-  note: string;
+  notes: string[][];
 };
 const assetsData = (siteData as unknown as { assets: Record<string, Assets> }).assets;
 export const assets = (l: Lang) => assetsData[extraLang(l)];

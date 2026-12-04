@@ -125,7 +125,7 @@ export default function AboutView({ lang }: { lang: Lang }) {
         </div>
       </section>
 
-      {/* 现有矿业资产：三个数字、涉及的矿种、在评估项目 */}
+      {/* 全球资产与项目布局：四个数字、覆盖的地区、三段说明 */}
       <section className="pd-block" lang={extraLang(lang) === lang ? undefined : 'en'}>
         <div data-reveal>
           <Label>{as.label}</Label>
@@ -148,9 +148,13 @@ export default function AboutView({ lang }: { lang: Lang }) {
               <li key={x}>{x}</li>
             ))}
           </ul>
-          <div className="assets-note">
-            <h3>{as.noteTitle}</h3>
-            <p>{as.note}</p>
+          <div className="assets-notes">
+            {as.notes.map(([h, x]) => (
+              <div key={h}>
+                <h3>{h}</h3>
+                <p>{x}</p>
+              </div>
+            ))}
           </div>
         </div>
       </section>
