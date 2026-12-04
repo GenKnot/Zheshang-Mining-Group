@@ -125,7 +125,7 @@ export default function AboutView({ lang }: { lang: Lang }) {
         </div>
       </section>
 
-      {/* 现有矿业资产：四个数字、按矿种的明细表、在评估项目 */}
+      {/* 现有矿业资产：三个数字、涉及的矿种、在评估项目 */}
       <section className="pd-block" lang={extraLang(lang) === lang ? undefined : 'en'}>
         <div data-reveal>
           <Label>{as.label}</Label>
@@ -143,33 +143,11 @@ export default function AboutView({ lang }: { lang: Lang }) {
               </div>
             ))}
           </dl>
-          <div className="assets-table">
-            <table>
-              <thead>
-                <tr>
-                  {as.head.map((h) => (
-                    <th key={h}>{h}</th>
-                  ))}
-                </tr>
-              </thead>
-              <tbody>
-                {as.rows.map((r) => (
-                  <tr key={r[0] + r[1]}>
-                    {r.map((c, i) => (
-                      <td key={as.head[i]}>{c}</td>
-                    ))}
-                  </tr>
-                ))}
-              </tbody>
-              <tfoot>
-                <tr>
-                  {as.total.map((c, i) => (
-                    <td key={as.head[i]}>{c}</td>
-                  ))}
-                </tr>
-              </tfoot>
-            </table>
-          </div>
+          <ul className="assets-minerals">
+            {as.minerals.map((x) => (
+              <li key={x}>{x}</li>
+            ))}
+          </ul>
           <div className="assets-note">
             <h3>{as.noteTitle}</h3>
             <p>{as.note}</p>
@@ -266,7 +244,6 @@ export default function AboutView({ lang }: { lang: Lang }) {
         <article className="member" data-reveal>
           <div className="member-photos">
             <img src="/team/ceo-portrait.jpg" alt={a.ceoName} loading="lazy" style={{ objectPosition: '50% 18%' }} />
-            <img src="/team/ceo-office.jpg" alt={a.ceoName} loading="lazy" style={{ objectPosition: '62% 50%' }} />
           </div>
           <div className="ceo">
             <h2>{a.ceoName}</h2>

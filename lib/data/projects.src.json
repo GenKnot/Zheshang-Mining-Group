@@ -990,17 +990,17 @@
       ],
       "t": {
         "zh-cn": {
-          "name": "南非西北省铬矿项目",
+          "name": "南非铬矿项目",
           "country": "南非",
           "mineral": "铬矿，伴生铂族元素",
           "area": "总面积 3000 公顷，其中约 5 公顷已获采矿许可",
           "stage": "在产，露天开采",
           "coop": "股权合作、联合开发，可洽谈",
-          "summary": "项目位于南非西北省，距约翰内斯堡直线约 260 公里，有公路相连。首采区块已取得采矿许可并投入生产，整块 3000 公顷土地由项目公司持有，具备由 5 公顷扩展至 3000 公顷的开发路径。",
+          "summary": "项目位于南非，有公路相连。首采区块已取得采矿许可并投入生产，整块 3000 公顷土地由项目公司持有，具备由 5 公顷扩展至 3000 公顷的开发路径。",
           "facts": [
             [
               "所在位置",
-              "南非西北省，距约翰内斯堡直线约 260 公里，矿区有道路与公路相连"
+              "南非，矿区有道路与公路相连"
             ],
             [
               "矿种",
@@ -1054,7 +1054,7 @@
             {
               "h": "区位与交通",
               "p": [
-                "项目位于南非西北省，距约翰内斯堡直线距离约 260 公里，矿区有道路与公路网相连，交通便利。南非拥有成熟的矿业运营环境和完善的法律保障。"
+                "项目位于南非，矿区有道路与公路网相连，交通便利。南非拥有成熟的矿业运营环境和完善的法律保障。"
               ]
             },
             {
@@ -1080,17 +1080,17 @@
           ]
         },
         "en": {
-          "name": "North West Chrome Project, South Africa",
+          "name": "Chrome Project, South Africa",
           "country": "South Africa",
           "mineral": "Chromite with associated PGEs",
           "area": "3,000 ha in total, incl. about 5 ha under mining permit",
           "stage": "In production, open pit",
           "coop": "Equity partnership or joint development, open to discussion",
-          "summary": "The project is in South Africa's North West Province, about 260 km in a straight line from Johannesburg, with road access. The first block holds a mining permit and is in production. The project company owns the full 3,000 ha of land, providing land access for potential expansion beyond the initial block of about 5 ha.",
+          "summary": "The project is in South Africa, with road access. The first block holds a mining permit and is in production. The project company owns the full 3,000 ha of land, providing land access for potential expansion beyond the initial block of about 5 ha.",
           "facts": [
             [
               "Location",
-              "North West Province, South Africa; about 260 km from Johannesburg, with road access to the site"
+              "South Africa, with road access to the site"
             ],
             [
               "Commodity",
@@ -1144,7 +1144,7 @@
             {
               "h": "Location and access",
               "p": [
-                "The project is in North West Province, about 260 km in a straight line from Johannesburg, with access to the road network. South Africa has an established mining and legal framework."
+                "The project is in South Africa, with access to the road network. South Africa has an established mining and legal framework."
               ]
             },
             {

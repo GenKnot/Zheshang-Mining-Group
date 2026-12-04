@@ -3832,7 +3832,7 @@ img.zsmi {
 }
 .assets-stats {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   margin: 0;
   border-top: 1px solid rgba(212, 171, 107, 0.2);
   border-bottom: 1px solid rgba(212, 171, 107, 0.2);
@@ -3859,45 +3859,19 @@ img.zsmi {
   line-height: 1.5;
   color: rgba(236, 232, 223, 0.78);
 }
-.assets-table {
-  padding: clamp(18px, 3vw, 36px) clamp(20px, 4vw, 56px);
-  overflow-x: auto;
+.assets-minerals {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 0;
+  padding: clamp(20px, 3vw, 34px) clamp(20px, 4vw, 56px);
+  list-style: none;
 }
-.assets-table table {
-  width: 100%;
-  min-width: 560px;
-  border-collapse: collapse;
+.assets-minerals li {
+  padding: 8px 16px;
+  border: 1px solid rgba(212, 171, 107, 0.34);
   font-size: clamp(14px, 1.1vw, 16px);
-}
-.assets-table th {
-  padding: 0 14px 12px 0;
-  text-align: left;
-  font-family: var(--mono);
-  font-size: 11px;
-  font-weight: 400;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  color: var(--gold);
-  border-bottom: 1px solid rgba(212, 171, 107, 0.3);
-  white-space: nowrap;
-}
-.assets-table td {
-  padding: 13px 14px 13px 0;
-  border-bottom: 1px solid rgba(236, 232, 223, 0.1);
   color: var(--ink);
-}
-.assets-table th:nth-child(3),
-.assets-table th:nth-child(4),
-.assets-table td:nth-child(3),
-.assets-table td:nth-child(4) {
-  text-align: right;
-  padding-right: clamp(20px, 4vw, 56px);
-  font-variant-numeric: tabular-nums;
-}
-.assets-table tfoot td {
-  border-bottom: 0;
-  border-top: 1px solid rgba(212, 171, 107, 0.3);
-  color: var(--gold);
 }
 .assets-note {
   padding: clamp(20px, 3vw, 36px) clamp(20px, 4vw, 56px) clamp(26px, 4vw, 48px);
@@ -3917,7 +3891,7 @@ img.zsmi {
     margin: 20px 0 0;
   }
   .assets-stats {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-columns: minmax(0, 1fr);
   }
   .assets-stats > div {
     padding: 20px 16px;
@@ -3925,10 +3899,10 @@ img.zsmi {
   .assets-stats > div:first-child {
     padding-left: 16px;
   }
-  .assets-stats > div:nth-child(odd) {
+  .assets-stats > div {
     border-left: 0;
   }
-  .assets-stats > div:nth-child(n + 3) {
+  .assets-stats > div + div {
     border-top: 1px solid rgba(212, 171, 107, 0.2);
   }
 }

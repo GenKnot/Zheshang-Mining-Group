@@ -150,15 +150,13 @@ export const extraLang = (l: Lang) => (l in teamData ? l : 'en');
 export const team = (l: Lang) => teamData[extraLang(l)];
 export const news = (l: Lang) => newsData[extraLang(l)];
 
-/** 现有矿业资产：统计数字、按矿种的明细表和一条在评估项目的说明 */
+/** 现有矿业资产：几个统计数字、涉及的矿种和一条在评估项目的说明 */
 export type Assets = {
   label: string;
   title: string;
   lead: string;
   stats: string[][];
-  head: string[];
-  rows: string[][];
-  total: string[];
+  minerals: string[];
   noteTitle: string;
   note: string;
 };

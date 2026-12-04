@@ -96,7 +96,7 @@
       "cta1": "查看项目库",
       "cta2": "联系我们",
       "aboutTitle": "面向全球的矿业投资与开发企业",
-      "aboutBody": "浙商矿业（亦称浙商矿投，ZSMI / ZSKT）是一家专注于国际矿业投资与开发的投资企业，国际总部设于中国香港，中国总部设于浙江杭州。公司已在非洲莫桑比克形成涵盖重砂矿、黄金、坦桑石、铍及钽铌矿的矿业投资布局，涉及 15 个控股及参股项目，项目覆盖面积约 2,300 平方公里。",
+      "aboutBody": "浙商矿业（亦称浙商矿投，ZSMI / ZSKT）是一家专注于国际矿业投资与开发的投资企业，国际总部设于中国香港，中国总部设于浙江杭州。公司已在非洲莫桑比克形成涵盖重砂矿、黄金、宝石及稀有金属的矿业投资布局，拥有十余个控股及参股项目，项目覆盖面积逾 2,000 平方公里。",
       "aboutMore": "了解公司",
       "bizLabel": "三大业务板块",
       "biz": [
@@ -156,7 +156,7 @@
       "cta1": "View projects",
       "cta2": "Contact us",
       "aboutTitle": "An international mining investment and development company",
-      "aboutBody": "ZS Mining Investment (ZSMI, ZSKT Group) is an investment company active in international mining, with its international headquarters in Hong Kong and its China headquarters in Hangzhou. In Mozambique, we hold controlling and minority interests in 15 mining projects covering heavy mineral sands, gold, tanzanite, beryllium and tantalum-niobium, over a total area of about 2,300 km².",
+      "aboutBody": "ZS Mining Investment (ZSMI, ZSKT Group) is an investment company active in international mining, with its international headquarters in Hong Kong and its China headquarters in Hangzhou. In Mozambique, we hold controlling and minority interests in more than ten mining projects covering heavy mineral sands, gold, gemstones and rare metals, over a total area of more than 2,000 km².",
       "aboutMore": "About the company",
       "bizLabel": "What we do",
       "biz": [
@@ -850,7 +850,7 @@
           "h": "我们是谁",
           "p": [
             "公司定位于全球矿业资产战略投资商、产业资本组织者及矿业项目深度开发参与者，以实际矿业权益为基础，通过资本、技术、产业需求和专业开发能力的结合，深度参与矿业资产价值创造过程。",
-            "公司已在非洲莫桑比克形成涵盖重砂矿、黄金、坦桑石、铍及钽铌矿的矿业投资布局，涉及 15 个控股及参股项目，并正在推进南非在产铬矿项目的投资评估。",
+            "公司已在非洲莫桑比克形成涵盖重砂矿、黄金、宝石及稀有金属的矿业投资布局，拥有十余个控股及参股项目，并正在推进南非在产铬矿项目的投资评估。",
             "资产层：通过自主投资、控股、参股及合作开发，获取具有长期商业价值的矿业资产权益。资本层：根据矿业资产的发展阶段与资金需求，引入具有战略协同价值的投资机构、产业资本及下游需求企业。产业层：与具备专业资质和国际项目执行经验的大型矿业工程企业合作，推动矿山建设、采选生产及矿产品交付。"
           ]
         },
@@ -928,7 +928,7 @@
           "h": "Who we are",
           "p": [
             "We act as a strategic investor in mining assets, an organiser of industrial capital and a hands-on participant in project development. Our work is based on real mining interests, and combines capital, technology, industrial demand and development expertise to build value in those assets.",
-            "In Mozambique, we hold controlling and minority interests in 15 mining projects covering heavy mineral sands, gold, tanzanite, beryllium and tantalum-niobium. We are also evaluating an operating chrome mine in South Africa.",
+            "In Mozambique, we hold controlling and minority interests in more than ten mining projects covering heavy mineral sands, gold, gemstones and rare metals. We are also evaluating an operating chrome mine in South Africa.",
             "We work at three levels. Assets: we acquire mining interests with long-term commercial value through direct investment, controlling and minority stakes, and joint development. Capital: we bring in investors, industrial capital and downstream buyers suited to each asset’s stage and funding needs. Industry: we work with large mining engineering companies that have the qualifications and international experience to build mines, run mining and processing, and deliver product."
           ]
         },
@@ -1577,183 +1577,57 @@
   "assets": {
     "zh-cn": {
       "label": "现有矿业资产",
-      "title": "莫桑比克：15 个控股及参股矿业项目",
-      "lead": "公司在莫桑比克的矿业投资布局涵盖重砂矿、黄金、坦桑石、铍及钽铌矿，其中控股项目 9 个、参股项目 6 个。",
+      "title": "莫桑比克：十余个控股及参股矿业项目",
+      "lead": "公司在莫桑比克的矿业投资布局覆盖多个矿种，包括控股项目和参股项目，多数项目已取得采矿权。",
       "stats": [
         [
-          "15",
+          "10+",
           "控股及参股项目"
         ],
         [
-          "2,299.5",
+          "2,000+",
           "项目覆盖面积（平方公里）"
         ],
         [
-          "12",
-          "采矿权项目"
-        ],
-        [
-          "3",
-          "探矿权项目"
+          "多矿种",
+          "贵金属、重砂矿、宝石及稀有金属"
         ]
       ],
-      "head": [
-        "矿种",
-        "持有方式",
-        "项目数量",
-        "面积（平方公里）",
-        "矿权性质"
-      ],
-      "rows": [
-        [
-          "重砂矿",
-          "控股",
-          "5",
-          "431.5",
-          "采矿权 4 · 探矿权 1"
-        ],
-        [
-          "黄金",
-          "控股",
-          "4",
-          "336",
-          "采矿权 2 · 探矿权 2"
-        ],
-        [
-          "黄金",
-          "参股",
-          "2",
-          "360",
-          "采矿权"
-        ],
-        [
-          "坦桑石",
-          "参股",
-          "1",
-          "693",
-          "采矿权"
-        ],
-        [
-          "铍矿",
-          "参股",
-          "1",
-          "156",
-          "采矿权"
-        ],
-        [
-          "钽矿",
-          "参股",
-          "1",
-          "150",
-          "采矿权"
-        ],
-        [
-          "钽铌矿",
-          "参股",
-          "1",
-          "173",
-          "采矿权"
-        ]
-      ],
-      "total": [
-        "合计",
-        "",
-        "15",
-        "2,299.5",
-        "采矿权 12 · 探矿权 3"
+      "minerals": [
+        "重砂矿",
+        "黄金",
+        "宝石",
+        "稀有金属"
       ],
       "noteTitle": "南非 · 在产铬矿项目（评估中）",
-      "note": "公司正在评估位于南非西北省的在产铬矿投资项目。项目涉及面积约 30 平方公里，现有露天开采区域 4.92 公顷，规划建设年产 200 万吨铬精矿的露天矿山。公司将在完成现场踏勘和尽职调查后推进收购。"
+      "note": "公司正在评估南非的在产铬矿投资项目，将在完成现场踏勘和尽职调查后推进收购。"
     },
     "en": {
       "label": "Mining assets",
-      "title": "Mozambique: 15 controlled and minority-held mining projects",
-      "lead": "Our portfolio in Mozambique covers heavy mineral sands, gold, tanzanite, beryllium and tantalum-niobium: 9 projects in which we hold a controlling interest and 6 in which we hold a minority interest.",
+      "title": "Mozambique: more than ten controlled and minority-held mining projects",
+      "lead": "Our portfolio in Mozambique spans several commodities and includes both controlling and minority interests. Most of the projects hold mining licences.",
       "stats": [
         [
-          "15",
+          "10+",
           "Controlled and minority-held projects"
         ],
         [
-          "2,299.5",
+          "2,000+",
           "Total area (km²)"
         ],
         [
-          "12",
-          "Mining licences"
-        ],
-        [
-          "3",
-          "Exploration licences"
+          "Multiple",
+          "Commodities: precious metals, heavy mineral sands, gemstones and rare metals"
         ]
       ],
-      "head": [
-        "Commodity",
-        "Interest",
-        "Projects",
-        "Area (km²)",
-        "Tenure"
-      ],
-      "rows": [
-        [
-          "Heavy mineral sands",
-          "Controlling",
-          "5",
-          "431.5",
-          "4 mining · 1 exploration"
-        ],
-        [
-          "Gold",
-          "Controlling",
-          "4",
-          "336",
-          "2 mining · 2 exploration"
-        ],
-        [
-          "Gold",
-          "Minority",
-          "2",
-          "360",
-          "Mining licence"
-        ],
-        [
-          "Tanzanite",
-          "Minority",
-          "1",
-          "693",
-          "Mining licence"
-        ],
-        [
-          "Beryllium",
-          "Minority",
-          "1",
-          "156",
-          "Mining licence"
-        ],
-        [
-          "Tantalum",
-          "Minority",
-          "1",
-          "150",
-          "Mining licence"
-        ],
-        [
-          "Tantalum-niobium",
-          "Minority",
-          "1",
-          "173",
-          "Mining licence"
-        ]
-      ],
-      "total": [
-        "Total",
-        "",
-        "15",
-        "2,299.5",
-        "12 mining · 3 exploration"
+      "minerals": [
+        "Heavy mineral sands",
+        "Gold",
+        "Gemstones",
+        "Rare metals"
       ],
       "noteTitle": "South Africa · operating chrome mine (under evaluation)",
-      "note": "We are evaluating an investment in an operating chrome mine in North West Province, South Africa. The project covers about 30 km², with 4.92 hectares currently mined by open pit, and the plan is to build an open-pit mine producing 2 million tonnes of chrome concentrate a year. We will proceed with the acquisition once the site visit and due diligence are complete."
+      "note": "We are evaluating an investment in an operating chrome mine in South Africa, and will proceed with the acquisition once the site visit and due diligence are complete."
     }
   },
   "plan": {
